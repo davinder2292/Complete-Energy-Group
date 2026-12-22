@@ -1,0 +1,86 @@
+[
+  {
+    "slug": "powerwall-2-vs-3",
+    "path": "/batteries/powerwall-2-vs-3/",
+    "title": "Powerwall 2 vs Powerwall 3 | Complete Energy Group",
+    "description": "Powerwall 2 or Powerwall 3 for an Australian home: AC-coupled battery beside your inverter, or an integrated inverter and battery. No universal winner.",
+    "h1": "Powerwall 2 or Powerwall 3",
+    "lead": "Both are Tesla batteries with 13.5 kWh of usable energy on the published residential sheet. They are not interchangeable. One keeps your solar inverter. The other replaces that role.",
+    "lastReviewed": "2026-12-06",
+    "leftName": "Powerwall 2",
+    "rightName": "Powerwall 3",
+    "rows": [
+      { "label": "Relationship to solar", "left": "AC-coupled. Your solar inverter stays.", "right": "Integrated solar inverter. The old inverter usually goes." },
+      { "label": "Usable energy", "left": "13.5 kWh", "right": "13.5 kWh" },
+      { "label": "Best moment to buy", "left": "You already have a healthy, compatible inverter.", "right": "You are building or replacing the solar inverter anyway." },
+      { "label": "Output", "left": "5 kW continuous on the common published sheet.", "right": "Higher, and market-specific. We use the Australian datasheet." },
+      { "label": "What we refuse to do", "left": "Promise it is still the best new-build choice.", "right": "Promise US brochure output on an Australian connection." }
+    ],
+    "sections": [
+      {
+        "heading": "A practical rule",
+        "paragraphs": ["If the inverter is new and warranted, start with Powerwall 2 and price Powerwall 3 only if you were going to change the inverter. If the inverter is old, tired or the wrong size, start with Powerwall 3 and stop paying to keep a weak inverter in the wall."]
+      }
+    ],
+    "faqs": [
+      { "q": "Can I add a Powerwall 3 next to a Powerwall 2?", "a": "Treat that as a design question for the specific gateway and firmware, not as a yes from a comparison page. We check Tesla's current pairing rules before anyone orders a mixed stack." }
+    ],
+    "sources": [{ "label": "Tesla Powerwall", "url": "https://www.tesla.com/powerwall" }]
+  },
+  {
+    "slug": "sungrow-vs-fronius",
+    "path": "/inverters/sungrow-vs-fronius/",
+    "title": "Sungrow vs Fronius inverters | Complete Energy Group",
+    "description": "Sungrow or Fronius for an Australian roof: value and range versus service reputation. Complete Energy Group specifies from the site, not from a brand ranking.",
+    "h1": "Sungrow or Fronius",
+    "lead": "Sungrow is the broad, widely installed choice. Fronius is the service-and-longevity choice. Neither wins every roof. The export limit and the battery decision usually pick the shortlist before the logo does.",
+    "lastReviewed": "2026-12-06",
+    "leftName": "Sungrow",
+    "rightName": "Fronius",
+    "rows": [
+      { "label": "Why people shortlist it", "left": "Range, price, one app for hybrid and battery.", "right": "Service reputation and a documented backup path on GEN24." },
+      { "label": "Battery story", "left": "Strongest inside the Sungrow battery family.", "right": "GEN24 hybrids have a defined battery path. Confirm the current compatible list." },
+      { "label": "Where it is the calm choice", "left": "A straightforward roof and a firm budget.", "right": "You want the service network and will pay for it." },
+      { "label": "What does not decide it", "left": "A forum ranking from another country.", "right": "A forum ranking from another country." }
+    ],
+    "sections": [
+      {
+        "heading": "Bring the roof, not the jersey",
+        "paragraphs": ["Shade, phase and a battery plan eliminate models on both sides. After that, the quote can show one Sungrow hybrid and one Fronius hybrid against the same array so you are comparing machines, not adjectives."]
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      { "label": "Sungrow", "url": "https://www.sungrowpower.com/" },
+      { "label": "Fronius", "url": "https://www.fronius.com/en/solar-energy" }
+    ]
+  },
+  {
+    "slug": "jinko-vs-longi",
+    "path": "/solar-panels/jinko-vs-longi/",
+    "title": "Jinko vs LONGi solar panels | Complete Energy Group",
+    "description": "Jinko or LONGi for an Australian roof. Compare the current datasheets: format, temperature coefficient and warranty. There is no permanent winner.",
+    "h1": "Jinko or LONGi",
+    "lead": "Both are volume manufacturers with modules on Australian roofs. The right one this quarter is whichever sheet tiles your roof, holds up in the heat, and has a warranty you can claim here. Next quarter the sheets move.",
+    "lastReviewed": "2026-12-06",
+    "leftName": "Jinko",
+    "rightName": "LONGi",
+    "rows": [
+      { "label": "How we choose", "left": "Current module format and temperature coefficient.", "right": "Current module format and temperature coefficient." },
+      { "label": "What we ignore", "left": "Factory capacity claims in a keynote.", "right": "Factory capacity claims in a keynote." },
+      { "label": "Hot climate", "left": "Read the temperature coefficient on the sheet in the quote.", "right": "Read the temperature coefficient on the sheet in the quote." },
+      { "label": "Small roof", "left": "Higher efficiency can mean fewer modules. Measure first.", "right": "Higher efficiency can mean fewer modules. Measure first." }
+    ],
+    "sections": [
+      {
+        "heading": "Ask for the sheet, not the slogan",
+        "paragraphs": ["A proposal from us names the model number. You can line that sheet up against the other brand's current model. If a seller will not name the model, they are selling a logo."]
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      { "label": "Jinko Solar", "url": "https://www.jinkosolar.com/" },
+      { "label": "LONGi", "url": "https://www.longi.com/" }
+    ]
+  }
+]

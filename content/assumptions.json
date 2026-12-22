@@ -1,0 +1,38 @@
+{
+  "reviewedOn": "2026-12-16",
+  "validForDays": 120,
+  "note": "These are planning assumptions for the on-page calculators. They are not your tariff, not a quote, and not a prediction of savings.",
+  "tariffCentsPerKwh": {
+    "ACT": 30,
+    "NSW": 35,
+    "NT": 30,
+    "QLD": 33,
+    "SA": 40,
+    "TAS": 28,
+    "VIC": 32,
+    "WA": 32
+  },
+  "feedInCentsPerKwh": {
+    "ACT": 6,
+    "NSW": 5,
+    "NT": 8,
+    "QLD": 5,
+    "SA": 4,
+    "TAS": 8,
+    "VIC": 4,
+    "WA": 3
+  },
+  "yieldKwhPerKwPerDay": {
+    "ACT": 4.3,
+    "NSW": 4,
+    "NT": 4.4,
+    "QLD": 4.2,
+    "SA": 4.2,
+    "TAS": 3.5,
+    "VIC": 3.6,
+    "WA": 4.4
+  },
+  "coverageTarget": 0.8,
+  "batteryCyclesPerYear": 300,
+  "batteryRoundTrip": 0.9
+}

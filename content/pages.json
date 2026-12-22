@@ -1,0 +1,629 @@
+[
+  {
+    "path": "/about/",
+    "template": "article",
+    "navLabel": "About",
+    "title": "About Complete Energy Group | Australian energy design",
+    "description": "Complete Energy Group designs and installs solar, batteries, EV charging and business energy systems for Australian homes and businesses, starting from your bill.",
+    "h1": "Energy systems designed around how you use power.",
+    "lead": "Complete Energy Group designs solar, batteries, EV charging and commercial energy projects for Australian homes and businesses. Every design starts with your usage, your roof and your local network rules, and comes with the assumptions written down.",
+    "lastReviewed": "2026-12-16",
+    "sections": [
+      {
+        "heading": "What we do",
+        "paragraphs": [
+          "A project starts with your consumption, your tariff, the roof or site, and your distributor's connection rules. From there we specify panels, an inverter, a battery if it adds value, and the network paperwork your distributor requires.",
+          "Homes, strata buildings and businesses get different designs. A 6.6 kW house system and a 50 kW workshop system are not scaled copies of each other."
+        ]
+      },
+      {
+        "heading": "Pricing",
+        "paragraphs": [
+          "We do not publish a single national price, because installed cost depends on the roof, the switchboard, metering, and the incentive settings on the day of installation. You get a written design first, with the price attached to that design."
+        ]
+      },
+      {
+        "heading": "How a project runs",
+        "paragraphs": [
+          "We review your usage and site, prepare a written design with its assumptions, and handle the network application. Licensed electricians install the system, and you receive commissioning records and manuals at handover. Ongoing maintenance is available on an agreed schedule."
+        ],
+        "bullets": [
+          "Usage, tariff and roof reviewed before a system size",
+          "Network application matched to your distributor",
+          "Commissioning records handed over with the manuals",
+          "Maintenance on a schedule you agree to"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Where are you based?",
+        "a": "We have offices in Sydney, Ingleburn, Melbourne, Brisbane, Perth and Adelaide, listed on the locations page. Please book an appointment before visiting. We also arrange work in other postcodes with local licensed electricians."
+      },
+      {
+        "q": "Are you an electricity retailer?",
+        "a": "No. We design and install solar, battery and EV charging systems. If we help compare retail plans for a business, you sign the contract directly with the retailer."
+      }
+    ]
+  },
+  {
+    "path": "/accreditations/",
+    "template": "credentials",
+    "navLabel": "Accreditations",
+    "title": "Licences and accreditations | Complete Energy Group",
+    "description": "Complete Energy Group's ABN, Clean Energy Council accreditation and state electrical contractor licences, and how to check each one yourself.",
+    "h1": "Licences and accreditations.",
+    "lead": "Solar and battery work in Australia requires a licensed electrical contractor and, for design and installation sign-off, Clean Energy Council accreditation. Our registration details are listed below so you can check them.",
+    "lastReviewed": "2026-12-16",
+    "sections": [
+      {
+        "heading": "What each credential means",
+        "paragraphs": [
+          "An ABN identifies the business. Clean Energy Council accreditation covers the designer or installer who signs off the job. Electrical contractor licences are issued by each state, so a New South Wales licence does not cover work in Western Australia."
+        ],
+        "bullets": [
+          "ABN, which you can check on ABN Lookup",
+          "Clean Energy Council accreditation for the people on your job",
+          "Electrical contractor licence for the state where the work happens",
+          "Products from the Clean Energy Council approved list at the time of installation"
+        ]
+      },
+      {
+        "heading": "Check before you sign",
+        "paragraphs": [
+          "Your quote names the accredited person who will design and sign off the installation, and the licence that covers your state. You can verify an ABN on abr.business.gov.au and an installer on the Clean Energy Council's find-an-installer directory."
+        ]
+      }
+    ],
+    "faqs": []
+  },
+  {
+    "path": "/reviews/",
+    "template": "reviews",
+    "navLabel": "Reviews",
+    "title": "Customer reviews | Complete Energy Group",
+    "description": "Reviews from Complete Energy Group customers, published with their permission and linked to the original source so you can check them.",
+    "h1": "Customer reviews.",
+    "lead": "We publish reviews from customers who agree to be identified, and from verified third-party listings. Each review keeps the customer's original words and shows the suburb and the system installed.",
+    "lastReviewed": "2026-12-16",
+    "sections": [
+      {
+        "heading": "Where our reviews come from",
+        "paragraphs": [
+          "Reviews are collected after commissioning, either through our Google Business Profile or as a written note from a customer who agrees to have their first name, suburb and system size shown. We keep the original and publish it unedited."
+        ]
+      }
+    ],
+    "faqs": []
+  },
+  {
+    "path": "/projects/",
+    "template": "projects",
+    "navLabel": "Projects",
+    "title": "Solar project case studies | Complete Energy Group",
+    "description": "Complete Energy Group solar and battery case studies, each with the suburb, system size, commissioning date and measured generation.",
+    "h1": "Case studies with the meter attached.",
+    "lead": "Each case study shows the suburb, the system size, the commissioning date and the generation measured by the monitoring system, published with the customer's permission.",
+    "lastReviewed": "2026-12-16",
+    "sections": [
+      {
+        "heading": "What each case study includes",
+        "paragraphs": [
+          "When a customer agrees to share their project, we publish what was installed, which distributor approved the connection, and what the monitoring recorded over a stated period."
+        ],
+        "bullets": [
+          "Suburb, not a street address",
+          "Panel array, inverter and battery if fitted",
+          "Commissioning month",
+          "Measured generation for a stated period",
+          "The customer's permission to publish"
+        ]
+      }
+    ],
+    "faqs": []
+  },
+  {
+    "path": "/contact/",
+    "template": "contact",
+    "navLabel": "Contact",
+    "title": "Contact Complete Energy Group | {phone}",
+    "description": "Call Complete Energy Group on {phone} or send a design enquiry online. Offices in Sydney, Ingleburn, Melbourne, Brisbane, Perth and Adelaide.",
+    "h1": "Talk to a designer.",
+    "lead": "Call {phone} or send the design form. Tell us your postcode and what you would like designed, and a designer will call you back.",
+    "lastReviewed": "2026-12-16",
+    "sections": [
+      {
+        "heading": "What happens after you send the form",
+        "paragraphs": [
+          "We confirm your mobile number by SMS so we can call you back, and check that your suburb and postcode match. A designer then contacts you to discuss your usage, your roof and what you want the system to do. You can also call {phone}."
+        ]
+      }
+    ],
+    "faqs": []
+  },
+  {
+    "path": "/get-a-quote/",
+    "template": "quote",
+    "navLabel": "Request a design",
+    "title": "Request a solar design | Complete Energy Group",
+    "description": "Ask Complete Energy Group for a solar, battery or commercial design. Share your postcode and goals, confirm your mobile by SMS, and a designer will call you.",
+    "h1": "Request a design.",
+    "lead": "Tell us your postcode, whether you own the property, and what you would like designed. We confirm your mobile number by SMS, then a designer calls you. Renters are welcome to ask, and we will tell you if the project needs the owner's approval.",
+    "lastReviewed": "2026-12-16",
+    "sections": [],
+    "faqs": [
+      {
+        "q": "Why do you ask for a code by SMS?",
+        "a": "It confirms the number belongs to you, so nobody else can submit an enquiry in your name. Once the number is confirmed, the design team is notified and will call you."
+      },
+      {
+        "q": "Will you add me to a mailing list?",
+        "a": "No. The consent box is unticked when the page loads, and ticking it only allows us to contact you about this enquiry by phone, SMS and email."
+      }
+    ]
+  },
+  {
+    "path": "/tools/",
+    "template": "tools",
+    "navLabel": "Calculators",
+    "title": "Solar size and battery payback tools | Complete Energy Group",
+    "description": "Estimate an Australian solar array from a bill or from annual use, and sketch a battery payback. Assumptions are dated and the result is not a quote.",
+    "h1": "Solar and battery calculators.",
+    "lead": "Three tools are on this page: system size from a quarterly bill, system size from annual kilowatt-hours, and a simple battery payback. Each shows the assumptions it uses, so you can see how the answer changes when they change.",
+    "lastReviewed": "2026-12-16",
+    "sections": [
+      {
+        "heading": "What a result is allowed to mean",
+        "paragraphs": [
+          "A kilowatt figure is a starting size for a conversation. Shading, export limits, a switchboard upgrade or a controlled load can make the right system smaller or larger. A payback year is arithmetic on the numbers you typed, not a promise that your bill will fall by that amount."
+        ]
+      }
+    ],
+    "faqs": []
+  },
+  {
+    "path": "/solar/",
+    "template": "hub",
+    "navLabel": "Solar",
+    "title": "Solar design for homes and businesses | Complete Energy Group",
+    "description": "Residential, commercial and off-grid solar from Complete Energy Group, including common Australian system sizes and how network rules change the design.",
+    "h1": "Solar, grouped by the job in front of you.",
+    "lead": "Start with the kind of site, not with a brand. Homes, businesses and stand-alone systems share hardware names and almost nothing else about the design.",
+    "lastReviewed": "2026-12-06",
+    "sections": [
+      {
+        "heading": "Pick the constraint that matters",
+        "paragraphs": [
+          "On a house it is often the roof, single-phase export and the evening load. On a business it is interval data, demand and whether the system sits under or over the small-scale threshold. Off-grid, the constraint is the worst week of weather, not the annual average."
+        ]
+      }
+    ],
+    "faqs": []
+  },
+  {
+    "path": "/solar/residential/",
+    "template": "article",
+    "navLabel": "Residential",
+    "title": "Residential solar design in Australia | Complete Energy Group",
+    "description": "Home solar design based on your bill, roof, switchboard and distributor export limit. Complete Energy Group specifies the array, inverter and storage.",
+    "h1": "A house system is a roof, a tariff and a limit.",
+    "lead": "Residential solar is not a 6.6 kW default with a battery taped on. We size it from a year of use where we can get it, from the way the roof faces, and from what the distributor will let you export.",
+    "lastReviewed": "2026-12-06",
+    "sections": [
+      {
+        "heading": "What we ask for before a drawing",
+        "paragraphs": [
+          "A recent bill shows the tariff, the controlled load and whether you are already on a demand or time-of-use structure. Photos of the switchboard and the roof tell us if the job is a straightforward array or a board upgrade. The postcode tells us the distributor."
+        ],
+        "bullets": [
+          "Quarterly or monthly consumption, not a guess from a neighbour",
+          "Roof material, pitch and shading",
+          "Single or three-phase supply",
+          "Whether backup of particular circuits matters",
+          "Plans to add an EV or a pool"
+        ]
+      },
+      {
+        "heading": "Storage is a second decision",
+        "paragraphs": [
+          "A battery is worth specifying when evening use, a poor feed-in rate, or backup is doing the economic work. It is not an automatic second line on a residential quote. The battery pages and the payback tool are there so you can see the spread between the tariff and the feed-in rate before you commit."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can you add panels to a system I already have?",
+        "a": "Sometimes. It depends on the inverter capacity, the roof, and whether the existing equipment is still supported. We would rather replace an inverter that cannot be expanded cleanly than force a hybrid of abandoned brands."
+      },
+      {
+        "q": "Do you handle the rebate paperwork?",
+        "a": "Where you are eligible and you choose to assign certificates, we step through that as part of the order. Eligibility and the certificate price change over time, so your quote shows the value used and the date it was taken."
+      }
+    ]
+  },
+  {
+    "path": "/solar/commercial/",
+    "template": "article",
+    "navLabel": "Commercial",
+    "title": "Commercial solar for Australian sites | Complete Energy Group",
+    "description": "Commercial solar specified from interval data, demand charges and roof or ground constraints. Complete Energy Group manages design through commissioning.",
+    "h1": "Commercial solar follows the load, not the roof.",
+    "lead": "A business array that ignores demand charges and operating hours will look cheap per watt and disappointing on the bill. We start with interval data where the retailer can provide it.",
+    "lastReviewed": "2026-12-06",
+    "sections": [
+      {
+        "heading": "The decisions that change the drawing",
+        "paragraphs": [
+          "Daytime load is the friend of a commercial array. A site that empties out at 4pm needs a different export and storage conversation than a cold store that runs all night. Three-phase supply is typical, and the network's export limit is often the cap, not the spare roof."
+        ],
+        "bullets": [
+          "Twelve months of interval data if it exists",
+          "Tariff, including demand if it applies",
+          "Roof structure, asbestos and access for maintenance",
+          "Shutdown windows the business can tolerate",
+          "Which certificate scheme applies to the system size"
+        ]
+      },
+      {
+        "heading": "Certificates for systems up to 1 MW",
+        "paragraphs": [
+          "Systems up to 100 kW earn small-scale technology certificates with a deeming period that falls each year until 2030. Since 1 October 2026, systems above 100 kW and up to 1 MW can earn STCs with a fixed five-year deeming period, or choose the Renewable Electricity Guarantee of Origin scheme instead. The proposal states which path it assumes and why."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can you work around trading hours?",
+        "a": "Shutdowns and crane days are planned with the site. A project programme is part of the commercial scope, not an afterthought once the panels are on the truck."
+      }
+    ]
+  },
+  {
+    "path": "/solar/off-grid/",
+    "template": "article",
+    "navLabel": "Off-grid",
+    "title": "Off-grid solar systems in Australia | Complete Energy Group",
+    "description": "Stand-alone solar and storage for sites with no reliable grid connection. Complete Energy Group sizes off-grid systems from the worst week, not the yearly average.",
+    "h1": "Off-grid is a stand-alone power system.",
+    "lead": "Off-grid does not mean a normal rooftop system with a battery and the grid as a silent partner. It means the site has to live through a run of cloudy days on what was specified. We treat that as a load study, not a product pick.",
+    "lastReviewed": "2026-12-06",
+    "sections": [
+      {
+        "heading": "What has to be listed",
+        "paragraphs": [
+          "Every large load matters: pumps, welders, air-conditioning, cold rooms. A diversity assumption that is wrong will flatten the batteries. Many sites still want a generator for the worst week, and the design should say so instead of hiding it."
+        ],
+        "bullets": [
+          "A load list with running and start watts",
+          "Days of autonomy you actually want",
+          "Water and communications loads that cannot drop",
+          "Fuel strategy if a generator is in the design",
+          "Service access, because a remote site is expensive to revisit"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is a hybrid system the same as off-grid?",
+        "a": "No. Hybrid usually means solar, a battery and a grid connection that can charge or backup. Off-grid has no retailer and no network to lean on. We will not sell you one under the other's name."
+      }
+    ]
+  },
+  {
+    "path": "/batteries/",
+    "template": "hub",
+    "navLabel": "Batteries",
+    "title": "Home and business batteries in Australia | Complete Energy Group",
+    "description": "Compare battery approaches for Australian solar: Tesla, BYD, Sungrow, Growatt, LG and Alpha ESS. Specification follows the tariff, backup need and inverter.",
+    "h1": "Batteries, chosen for the evening you are trying to cover.",
+    "lead": "A battery brand is the last decision, not the first. Usable capacity, backup circuits, the inverter you already have, and the federal Cheaper Home Batteries Program discount all shape the right choice.",
+    "lastReviewed": "2026-12-16",
+    "sections": [
+      {
+        "heading": "How we narrow the list",
+        "paragraphs": [
+          "We check the Clean Energy Council approved list, Australian warranty support, and whether the battery suits the inverter you have or the one we are specifying. Modular low-voltage stacks and all-in-one high-voltage units suit different switchboards."
+        ]
+      },
+      {
+        "heading": "Incentives for batteries",
+        "paragraphs": [
+          "Eligible batteries earn small-scale technology certificates under the federal Cheaper Home Batteries Program, which lowers the installed price. Changes from 1 March and 1 April 2027 reduce support for capacity above 14 kWh and remove it above 25 kWh. Some states add their own support. The rebates section explains what applies where you live."
+        ]
+      }
+    ],
+    "faqs": []
+  },
+  {
+    "path": "/inverters/",
+    "template": "hub",
+    "navLabel": "Inverters",
+    "title": "Solar inverters for Australian roofs | Complete Energy Group",
+    "description": "String, hybrid and microinverters specified for Australian grids. Complete Energy Group covers Sungrow, GoodWe, Fronius, Enphase and SAJ without a house brand.",
+    "h1": "The inverter is the part the network actually sees.",
+    "lead": "Export limits, phase balance and monitoring all land on the inverter. We specify string, hybrid or microinverters from the connection rules backward, then from the roof.",
+    "lastReviewed": "2026-12-06",
+    "sections": [
+      {
+        "heading": "Three topologies, not a ranking",
+        "paragraphs": [
+          "A string inverter is simple and serviceable when the roof is a clean face. A hybrid inverter earns its place when a battery is in the design. Microinverters earn theirs on broken roofs and where module-level shutdown or shade is the issue. None of those sentences is a brand winner."
+        ]
+      }
+    ],
+    "faqs": []
+  },
+  {
+    "path": "/solar-panels/",
+    "template": "hub",
+    "navLabel": "Panels",
+    "title": "Solar panels approved for Australia | Complete Energy Group",
+    "description": "How Complete Energy Group specifies solar modules for Australian roofs, including Jinko, LONGi, Trina, JA Solar, Sharp and Suntech.",
+    "h1": "Modules are a datasheet, a warranty and a roof.",
+    "lead": "We specify panels that are on the Australian approved list at the time of order, with a warranty path you can actually use here. Wattage is not a quality score.",
+    "lastReviewed": "2026-12-06",
+    "sections": [
+      {
+        "heading": "What we compare",
+        "paragraphs": [
+          "Efficiency matters when the roof is small. Temperature coefficient matters more in a hot climate than a brochure efficiency measured at 25 degrees. Frame, wind rating and the mounting system have to suit the site. We write those choices down in the design, not as a slogan on the box."
+        ]
+      }
+    ],
+    "faqs": []
+  },
+  {
+    "path": "/ev-charging/",
+    "template": "article",
+    "navLabel": "EV charging",
+    "title": "EV charging with solar in Australia | Complete Energy Group",
+    "description": "Home and workplace EV charging designed around the switchboard, the array and the distributor. Complete Energy Group specifies the circuit before the charger.",
+    "h1": "A charger is a circuit first.",
+    "lead": "Electric vehicle charging fails when it is treated as a socket on a tired switchboard. We look at spare capacity, whether you want solar surplus charging, and whether the car is home in daylight.",
+    "lastReviewed": "2026-12-06",
+    "sections": [
+      {
+        "heading": "The questions that size the charger",
+        "paragraphs": [
+          "Single-phase homes often cannot add a large charger and a big array export at the same time without load management. Three-phase sites have more room and more ways to get the load management wrong. We specify the charger after the board, not from a car brochure."
+        ],
+        "bullets": [
+          "Where the car is parked during solar hours",
+          "Kilometres driven on a normal week",
+          "Spare ways in the switchboard",
+          "Whether the array should pause export and feed the car",
+          "Body corporate or workplace rules if you do not own the wall"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Do I need a battery as well as a charger?",
+        "a": "Not by default. If the car is home in the day, solar can charge it directly. A battery helps when the car arrives after dark. We will say which one your timetable supports."
+      }
+    ]
+  },
+  {
+    "path": "/business-energy/",
+    "template": "hub",
+    "navLabel": "Business energy",
+    "title": "Business energy services | Complete Energy Group",
+    "description": "Energy brokerage, STC trading, modelling, engineering, project management and maintenance for Australian businesses. Scoped as separate jobs, not a bundle.",
+    "h1": "Business energy, split into jobs you can buy.",
+    "lead": "Brokerage, certificates, modelling, engineering, delivery and maintenance are different engagements. This section is organised that way so you can ask for the piece you need.",
+    "lastReviewed": "2026-12-06",
+    "sections": [
+      {
+        "heading": "Buy the piece you need",
+        "paragraphs": [
+          "A business that wants its retail offer checked does not have to buy a solar array. A site that already has an array may only need a maintenance schedule. Each page below says what the engagement includes and what it refuses to promise."
+        ]
+      }
+    ],
+    "faqs": []
+  },
+  {
+    "path": "/business-energy/brokerage/",
+    "template": "article",
+    "navLabel": "Energy brokerage",
+    "title": "Business energy brokerage in Australia | Complete Energy Group",
+    "description": "Compare published electricity offers for Australian businesses. Complete Energy Group is not the retailer. You contract the retailer you choose.",
+    "h1": "Brokerage compares offers. It does not sell you power.",
+    "lead": "We line up published retail offers you are eligible for and show the assumptions. The contract, the credit check and the bill stay between you and the retailer. We are not that retailer.",
+    "lastReviewed": "2026-12-06",
+    "sections": [
+      {
+        "heading": "What you should expect to see",
+        "paragraphs": [
+          "A comparison that names the tariff structure, the term, and any benefit that expires. Green-power percentages and solar feed-in, where they apply, are separate lines. We keep them separate so you can check every saving."
+        ],
+        "bullets": [
+          "Offers you are eligible for, not a national average",
+          "Term, exit conditions and benefit expiry",
+          "Demand charges called out if they exist",
+          "You sign with the retailer"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is this financial advice?",
+        "a": "No. It is a comparison of energy offers. It is not a recommendation to invest, and it is not a prediction of next year's wholesale price."
+      }
+    ]
+  },
+  {
+    "path": "/business-energy/stc-trading/",
+    "template": "article",
+    "navLabel": "STC trading",
+    "title": "STC trading and assignment in Australia | Complete Energy Group",
+    "description": "Understand small-scale technology certificates, assignment at sale, and why the STC price moves. Complete Energy Group explains the choice without a price promise.",
+    "h1": "STCs are certificates, not a fixed discount.",
+    "lead": "Small-scale technology certificates are created under the Small-scale Renewable Energy Scheme and registered with the Clean Energy Regulator. You can assign them at the point of sale or, in some cases, create and sell them yourself. The price changes, so your quote shows the value used and the date it was taken.",
+    "lastReviewed": "2026-12-06",
+    "sections": [
+      {
+        "heading": "The choice we will actually explain",
+        "paragraphs": [
+          "Assignment is simple and is how most households see a point-of-sale reduction. Creating certificates yourself means registry admin, timing and price risk. For a business or an installer, those are real trade-offs. We walk through them against the current regulator rules and we cite the source in the proposal."
+        ],
+        "bullets": [
+          "Eligibility is checked, not assumed",
+          "Assignment versus sale is a written choice",
+          "No guaranteed certificate price",
+          "Not personal financial advice"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can you tell me what an STC will be worth next quarter?",
+        "a": "No. Anyone who does is guessing. We can show you the price used in a specific quote and the date it was struck."
+      }
+    ]
+  },
+  {
+    "path": "/business-energy/modelling/",
+    "template": "article",
+    "navLabel": "Energy modelling",
+    "title": "Energy modelling for Australian sites | Complete Energy Group",
+    "description": "Interval-data and yield models for Australian solar and storage projects. Complete Energy Group lists every assumption and does not guarantee the weather.",
+    "h1": "A model is a list of assumptions with arithmetic.",
+    "lead": "We model generation and load from interval data, a tariff, shading and a yield figure you can trace. The output is a scenario, not a warranty that the sun will match the file.",
+    "lastReviewed": "2026-12-06",
+    "sections": [
+      {
+        "heading": "What you receive",
+        "paragraphs": [
+          "A written model: the weather source, the degradation assumption, the export cap, and the tariff used. If we do not have interval data we say the model is coarser. Gaps in the data are labelled rather than filled with a typical house."
+        ]
+      }
+    ],
+    "faqs": []
+  },
+  {
+    "path": "/business-energy/engineering/",
+    "template": "article",
+    "navLabel": "Engineering",
+    "title": "Solar engineering to Australian standards | Complete Energy Group",
+    "description": "Array, inverter and storage design against AS/NZS 5033, AS/NZS 4777 and AS/NZS 3000. Complete Energy Group documents voltage rise and the network application.",
+    "h1": "Engineering is the drawing the electrician can build.",
+    "lead": "We design to the Australian standards that govern the array, the inverter connection and the wiring. The deliverable is a drawing and a calculation, not a mood board.",
+    "lastReviewed": "2026-12-06",
+    "sections": [
+      {
+        "heading": "The rules we design against",
+        "paragraphs": [
+          "Array installation is framed by AS/NZS 5033, grid connection of inverters by AS/NZS 4777, and the electrical installation by AS/NZS 3000. Distributors add their own connection rules on top. A design that ignores voltage rise or the export limit will fail at the application, which is the expensive time to find out."
+        ]
+      }
+    ],
+    "faqs": []
+  },
+  {
+    "path": "/business-energy/project-management/",
+    "template": "article",
+    "navLabel": "Project management",
+    "title": "Energy project management | Complete Energy Group",
+    "description": "Programme, network applications and commissioning records for Australian solar and storage projects. Complete Energy Group keeps the shutdown plan with the drawing.",
+    "h1": "Someone has to own the programme.",
+    "lead": "Equipment on a truck is not a project. The programme covers the network application, procurement, site access, shutdowns and the commissioning record. We run that sequence and we write down who is responsible for each gate.",
+    "lastReviewed": "2026-12-06",
+    "sections": [
+      {
+        "heading": "What 'done' means",
+        "paragraphs": [
+          "Done is a commissioned system, a passed network connection, manuals in the owner's hands, and monitoring that the owner can log in to. It is not the day the panels land on the roof."
+        ]
+      }
+    ],
+    "faqs": []
+  },
+  {
+    "path": "/business-energy/maintenance/",
+    "template": "article",
+    "navLabel": "Maintenance",
+    "title": "Solar maintenance and fault response | Complete Energy Group",
+    "description": "Inspection and fault response for Australian solar and storage. Response times are set out in the maintenance schedule you sign.",
+    "h1": "Maintenance is a schedule, not a promise of forever.",
+    "lead": "Arrays need inspection, inverters need firmware and fault codes read by someone who knows the platform, and batteries need their own checks. We offer that as a written schedule with a response time in it. If it is not in the schedule, it is not included.",
+    "lastReviewed": "2026-12-06",
+    "sections": [
+      {
+        "heading": "A useful visit",
+        "paragraphs": [
+          "We look at generation against the model, isolators, labels, shading that was not there at install, and any alarm the monitoring platform has raised. We do not sell a monitoring subscription we do not operate. If your inverter already reports, we use that."
+        ]
+      }
+    ],
+    "faqs": []
+  },
+  {
+    "path": "/guides/",
+    "template": "guides",
+    "navLabel": "Guides",
+    "title": "Australian solar and battery guides | Complete Energy Group",
+    "description": "Dated explainers on system size, battery payback, STCs, commercial solar and export limits. Written for Australia and reviewed on the date shown.",
+    "h1": "Guides with a review date.",
+    "lead": "These are explainers, not quotes. Each one says when it was reviewed. If the regulator or a distributor changes a rule, the date is how you know whether you are reading a current page.",
+    "lastReviewed": "2026-12-06",
+    "sections": [
+      {
+        "heading": "How to use them",
+        "paragraphs": [
+          "Read the guide, then use the calculator only if you want to see the arithmetic move. When you want a number you can sign, ask for a design against your meter."
+        ]
+      }
+    ],
+    "faqs": []
+  },
+  {
+    "path": "/locations/",
+    "template": "locations",
+    "navLabel": "Locations",
+    "title": "Complete Energy Group offices in Australia",
+    "description": "Complete Energy Group offices in Sydney, Ingleburn, Melbourne, Brisbane, Perth and Adelaide, plus how we cover Tasmania, the ACT and the Northern Territory.",
+    "h1": "Our offices and service areas.",
+    "lead": "We have offices in six cities. Each city and state page covers the local distributor, climate and export rules. Please book an appointment before visiting an office.",
+    "lastReviewed": "2026-12-16",
+    "sections": [
+      {
+        "heading": "Tasmania, the ACT and the Northern Territory",
+        "paragraphs": [
+          "We do not have offices in Tasmania, the ACT or the Northern Territory. Their pages explain the local network and incentive rules, and work there is arranged by postcode with a local licensed electrician."
+        ]
+      }
+    ],
+    "faqs": []
+  },
+  {
+    "path": "/rebates-and-savings/",
+    "template": "rebates",
+    "navLabel": "Rebates",
+    "title": "Australian solar rebates and STCs | Complete Energy Group",
+    "description": "How Australian solar and battery incentives work: federal STCs, the Cheaper Home Batteries Program, and the programs open in each state and territory.",
+    "h1": "Solar and battery rebates in Australia.",
+    "lead": "The main national incentive for rooftop solar and home batteries is the certificate scheme run by the Clean Energy Regulator. States and territories add their own programs, which open, change and close. Start with the federal page, then read the page for your state.",
+    "lastReviewed": "2026-12-16",
+    "sections": [
+      {
+        "heading": "How to use this section",
+        "paragraphs": [
+          "Read the federal page first, then the page for the state where the system will be installed. Your proposal shows the dollar value of each incentive, the date it was calculated, and the rule it relied on."
+        ],
+        "bullets": [
+          "Federal certificates and the Cheaper Home Batteries Program: Clean Energy Regulator",
+          "State programs: the agency named on each state page",
+          "Feed-in tariffs: your electricity retailer",
+          "Incentive values are confirmed in your written quote"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Why don't you list a rebate dollar amount?",
+        "a": "Certificate prices move, battery STC factors step down on fixed dates, and state programs change. Your quote shows the exact value used and the date it was calculated, so the number you see is the number you pay."
+      }
+    ]
+  }
+]

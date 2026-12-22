@@ -1,0 +1,40 @@
+CREATE TABLE IF NOT EXISTS leads (
+  id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
+  public_id CHAR(32) NOT NULL,
+  created_at DATETIME NOT NULL,
+  name VARCHAR(80) NOT NULL,
+  email VARCHAR(120) NOT NULL,
+  phone_e164 VARCHAR(20) NOT NULL,
+  postcode CHAR(4) NOT NULL,
+  suburb VARCHAR(80) NOT NULL,
+  state CHAR(3) NOT NULL,
+  owner_status VARCHAR(20) NOT NULL,
+  roof_type VARCHAR(40) NOT NULL,
+  quarterly_bill INT UNSIGNED NULL,
+  timeline VARCHAR(40) NOT NULL,
+  interest VARCHAR(40) NOT NULL,
+  message VARCHAR(500) NOT NULL,
+  consent TINYINT(1) NOT NULL,
+  score INT NOT NULL,
+  tier VARCHAR(20) NOT NULL,
+  otp_verified TINYINT(1) NOT NULL DEFAULT 0,
+  status VARCHAR(20) NOT NULL,
+  ip_hash CHAR(64) NOT NULL,
+  user_agent VARCHAR(180) NOT NULL,
+  PRIMARY KEY (id),
+  UNIQUE KEY public_id (public_id),
+  KEY phone_created (phone_e164, created_at),
+  KEY email_created (email, created_at)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE IF NOT EXISTS otp_challenges (
+  id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
+  lead_public_id CHAR(32) NOT NULL,
+  phone_e164 VARCHAR(20) NOT NULL,
+  code_hash CHAR(64) NOT NULL,
+  expires_at DATETIME NOT NULL,
+  attempts TINYINT UNSIGNED NOT NULL DEFAULT 0,
+  used TINYINT(1) NOT NULL DEFAULT 0,
+  PRIMARY KEY (id),
+  KEY lead_public_id (lead_public_id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;

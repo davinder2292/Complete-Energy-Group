@@ -1,0 +1,31 @@
+{
+  "name": "Complete Energy Group",
+  "url": "https://completeenergygroup.com.au",
+  "locale": "en-AU",
+  "phoneDisplay": "1300 339 596",
+  "phoneE164": "+611300339596",
+  "phoneHours": null,
+  "email": null,
+  "offices": [
+    { "slug": "sydney", "city": "Sydney", "stateCode": "NSW", "addressLines": ["Level 57, MLC Centre", "19-29 Martin Place", "Sydney NSW 2000"], "lon": 151.21, "lat": -33.87 },
+    { "slug": "ingleburn", "city": "Ingleburn", "stateCode": "NSW", "addressLines": ["19 Memorial Avenue", "Ingleburn NSW 2565"], "lon": 150.87, "lat": -34.0 },
+    { "slug": "melbourne", "city": "Melbourne", "stateCode": "VIC", "addressLines": ["805/220 Collins Street", "Melbourne VIC 3000"], "lon": 144.96, "lat": -37.81 },
+    { "slug": "brisbane", "city": "Brisbane", "stateCode": "QLD", "addressLines": ["Level 19, 10 Eagle Street", "Brisbane QLD 4000"], "lon": 153.03, "lat": -27.47 },
+    { "slug": "perth", "city": "Perth", "stateCode": "WA", "addressLines": ["202/37 Barrack Street", "Perth WA 6000"], "lon": 115.86, "lat": -31.95 },
+    { "slug": "adelaide", "city": "Adelaide", "stateCode": "SA", "addressLines": ["3/55 Gawler Place", "Adelaide SA 5000"], "lon": 138.6, "lat": -34.93 }
+  ],
+  "logo": "/brand/logo-black.png",
+  "logoWhite": "/brand/logo-white.png",
+  "googleSiteVerification": "",
+  "bingSiteVerification": "",
+  "credentials": {
+    "abn": null,
+    "cecAccreditation": null,
+    "licences": []
+  },
+  "editorial": {
+    "name": "Complete Energy Group",
+    "role": "Editorial team",
+    "bio": "Guides are written by Complete Energy Group and dated each time they are reviewed against the official source."
+  }
+}

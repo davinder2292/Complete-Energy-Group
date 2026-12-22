@@ -1,0 +1,380 @@
+[
+  {
+    "kind": "state",
+    "slug": "nsw",
+    "stateSlug": "nsw",
+    "stateCode": "NSW",
+    "stateName": "New South Wales",
+    "city": "New South Wales",
+    "path": "/locations/nsw/",
+    "title": "Solar design in New South Wales | Complete Energy Group",
+    "description": "Solar and battery design for New South Wales, including Ausgrid, Endeavour and Essential Energy export rules. Offices published in Sydney and Ingleburn.",
+    "h1": "New South Wales",
+    "lead": "NSW has three distributors, each with its own connection rules. Ausgrid covers Sydney CBD, the eastern and northern suburbs, the Central Coast and the Hunter. Endeavour Energy covers Greater Western Sydney, the Illawarra and the Southern Highlands. Essential Energy covers most of regional NSW. Your design is built for the network you are on.",
+    "lastReviewed": "2026-12-16",
+    "staffed": false,
+    "distributor": "Ausgrid, Endeavour Energy or Essential Energy",
+    "irradiance": "About 4.0 kWh per kilowatt per day for Sydney as an annual average, a little lower on cloudy parts of the coast and higher inland.",
+    "climate": "Humid summers on the coast and hotter, drier roofs inland. Temperature coefficient matters west of the ranges.",
+    "exportNote": "Single-phase export caps around 5 kW are common and are not universal. The connection offer is the document that counts.",
+    "sections": [
+      {
+        "heading": "Our NSW offices",
+        "paragraphs": [
+          "Our NSW offices are in Sydney and Ingleburn. Other postcodes are covered with a licensed electrician where we can attend. Tell us your postcode and we will confirm."
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "sydney",
+    "stateSlug": "nsw",
+    "stateCode": "NSW",
+    "stateName": "New South Wales",
+    "city": "Sydney",
+    "path": "/locations/nsw/sydney/",
+    "title": "Solar and batteries in Sydney | Complete Energy Group",
+    "description": "Sydney solar and battery design under Ausgrid rules, from shaded terrace roofs to three-phase family homes, with a written design before any price.",
+    "h1": "Sydney",
+    "lead": "Inner Sydney roofs are small, often shaded by neighbours, and frequently sit on an older switchboard. Our Sydney office is at {address:sydney}. Please book an appointment before you visit.",
+    "lastReviewed": "2026-12-16",
+    "staffed": false,
+    "distributor": "Ausgrid",
+    "irradiance": "About 4.0 kWh/kW/day as an annual average for an unshaded north face, before shade from neighbouring buildings.",
+    "climate": "Coastal humidity and salt air. Mounting hardware and isolators are chosen to suit the coast.",
+    "exportNote": "Ausgrid export limits are confirmed in the connection application for your meter, not taken from a suburb average.",
+    "sections": [
+      {
+        "heading": "Terraces and apartments",
+        "paragraphs": [
+          "A terrace with one clear roof face is a layout problem. An apartment is often a strata question before it is an electrical one. We tell you which of those we can help with before anyone measures the roof."
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "ingleburn",
+    "stateSlug": "nsw",
+    "stateCode": "NSW",
+    "stateName": "New South Wales",
+    "city": "Ingleburn",
+    "path": "/locations/nsw/ingleburn/",
+    "title": "Solar in Ingleburn, south-west Sydney | Complete Energy Group",
+    "description": "Solar and battery design for Ingleburn and south-west Sydney under Endeavour Energy, sized for larger family roofs, pools and electric vehicles.",
+    "h1": "Ingleburn",
+    "lead": "South-west Sydney roofs are larger than inner-city ones, and the distributor is usually Endeavour Energy. Our Ingleburn office is at {address:ingleburn}. Please book before you travel.",
+    "lastReviewed": "2026-12-16",
+    "staffed": false,
+    "distributor": "Endeavour Energy",
+    "irradiance": "About 4.0 to 4.2 kWh/kW/day as an annual average on a clear north face, with hot roof temperatures in summer.",
+    "climate": "Hotter summer afternoons than the coast, so panel temperature losses are included in the yield model.",
+    "exportNote": "Endeavour connection and export settings are taken from the current connection agreement for the site.",
+    "sections": [
+      {
+        "heading": "Family homes with room",
+        "paragraphs": [
+          "Many houses here can fit more than 6.6 kW. Whether they should depends on daytime use, a pool or an EV, and the export limit. We size from your bill first, then check the roof."
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "state",
+    "slug": "vic",
+    "stateSlug": "vic",
+    "stateCode": "VIC",
+    "stateName": "Victoria",
+    "city": "Victoria",
+    "path": "/locations/vic/",
+    "title": "Solar design in Victoria | Complete Energy Group",
+    "description": "Victorian solar and battery design across CitiPower, Powercor, AusNet, Jemena and United Energy, with state programs checked at quote time.",
+    "h1": "Victoria",
+    "lead": "Victoria has lower winter yield than the northern states, and five distributors with their own connection standards. Solar Victoria still offers a solar panel rebate for eligible households until 30 June 2027, after which support moves into the Victorian Energy Upgrades program.",
+    "lastReviewed": "2026-12-16",
+    "staffed": false,
+    "distributor": "CitiPower, Powercor, AusNet Services, Jemena or United Energy",
+    "irradiance": "About 3.6 kWh/kW/day for Melbourne as an annual average, with much lower output in winter.",
+    "climate": "Cool, cloudy winters and lower annual yield than the northern states. Models use Victorian figures.",
+    "exportNote": "Each Victorian distributor publishes its own connection standard. The National Metering Identifier decides which one applies.",
+    "sections": [
+      {
+        "heading": "State programs",
+        "paragraphs": [
+          "Solar Victoria battery loans have closed, so batteries rely on the federal Cheaper Home Batteries Program. The solar panel rebate has income, property value and installer requirements. Our Victorian incentives page has the details, and every proposal names the program rule it used."
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "melbourne",
+    "stateSlug": "vic",
+    "stateCode": "VIC",
+    "stateName": "Victoria",
+    "city": "Melbourne",
+    "path": "/locations/vic/melbourne/",
+    "title": "Solar and batteries in Melbourne | Complete Energy Group",
+    "description": "Melbourne solar and battery design for CitiPower, Jemena, United Energy and Powercor areas, modelled across the whole year, not just January.",
+    "h1": "Melbourne",
+    "lead": "Inner Melbourne roofs are tight and the winter sun is low. Our Melbourne office is at {address:melbourne}. The inner-city distributor is usually CitiPower; your bill confirms which network you are on.",
+    "lastReviewed": "2026-12-16",
+    "staffed": false,
+    "distributor": "CitiPower in the inner city. Neighbouring suburbs may be Jemena, United Energy or Powercor",
+    "irradiance": "About 3.6 kWh/kW/day as an annual average for a good north face. Winter output is the figure that matters most for bills.",
+    "climate": "Cool and four-season, often with shade from two-storey neighbours. Panel layout matters more than wattage.",
+    "exportNote": "CitiPower connection requirements are applied per site, so export limits are confirmed for your address.",
+    "sections": [
+      {
+        "heading": "Winter is the design month",
+        "paragraphs": [
+          "A Melbourne model that only shows January will look impressive and tell you very little. We show the whole year, including the winter months when bills are highest."
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "state",
+    "slug": "qld",
+    "stateSlug": "qld",
+    "stateCode": "QLD",
+    "stateName": "Queensland",
+    "city": "Queensland",
+    "path": "/locations/qld/",
+    "title": "Solar design in Queensland | Complete Energy Group",
+    "description": "Queensland solar design for Energex and Ergon networks, with high yield and hot-roof temperature losses both on the page.",
+    "h1": "Queensland",
+    "lead": "Queensland has strong sun and hot roofs. Energex covers the south-east and Ergon Energy covers the rest of the state, and their connection processes differ. There is no open state battery rebate, so batteries rely on the federal discount.",
+    "lastReviewed": "2026-12-16",
+    "staffed": false,
+    "distributor": "Energex or Ergon Energy",
+    "irradiance": "About 4.2 kWh/kW/day for Brisbane as an annual average, higher in the north. Heat reduces output on hot days.",
+    "climate": "High sun and high panel temperatures, so temperature losses are part of every yield model.",
+    "exportNote": "Export limits and phase rules differ between Energex and Ergon and are taken from the current connection standard.",
+    "sections": [
+      {
+        "heading": "Sized for Queensland homes",
+        "paragraphs": [
+          "A standard 6.6 kW system is often the wrong size for a Queensland home running air-conditioning all afternoon. We size from your bill and your daytime load."
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "brisbane",
+    "stateSlug": "qld",
+    "stateCode": "QLD",
+    "stateName": "Queensland",
+    "city": "Brisbane",
+    "path": "/locations/qld/brisbane/",
+    "title": "Solar and batteries in Brisbane | Complete Energy Group",
+    "description": "Brisbane solar and battery design under Energex, built for hot roofs, storm season and the afternoon air-conditioning load most homes carry.",
+    "h1": "Brisbane",
+    "lead": "Brisbane arrays work hardest in the afternoon, which is also when the air-conditioner runs. Our Brisbane office is at {address:brisbane}. The distributor for the city is Energex.",
+    "lastReviewed": "2026-12-16",
+    "staffed": false,
+    "distributor": "Energex",
+    "irradiance": "About 4.2 kWh/kW/day as an annual average on a clear north face.",
+    "climate": "Hot, humid and storm-prone. Mounting and isolation hardware is chosen to suit.",
+    "exportNote": "Energex connection and export limits are confirmed on the application for the site.",
+    "sections": [
+      {
+        "heading": "Afternoon load is the opportunity",
+        "paragraphs": [
+          "Cooling load lines up with solar generation better here than in a southern winter. A battery then covers the evening and provides backup during storms."
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "state",
+    "slug": "wa",
+    "stateSlug": "wa",
+    "stateCode": "WA",
+    "stateName": "Western Australia",
+    "city": "Western Australia",
+    "path": "/locations/wa/",
+    "title": "Solar design in Western Australia | Complete Energy Group",
+    "description": "Western Australian solar on the South West Interconnected System and beyond. High yield, Western Power rules, and rebates that are not the eastern states'.",
+    "h1": "Western Australia",
+    "lead": "Western Australia is not part of the National Electricity Market. Western Power runs the South West Interconnected System, and Horizon Power supplies regional areas. The WA Residential Battery Scheme gives eligible Synergy and Horizon Power customers a rebate for batteries that join a virtual power plant.",
+    "lastReviewed": "2026-12-16",
+    "staffed": false,
+    "distributor": "Western Power or Horizon Power",
+    "irradiance": "About 4.4 kWh/kW/day for Perth as an annual average, higher further north, with strong summer heat.",
+    "climate": "High sun and hot roofs. Inverter location and module temperature both matter.",
+    "exportNote": "Export limits depend on Western Power hosting capacity in your area, so they are checked for each address.",
+    "sections": [
+      {
+        "heading": "WA has its own programs",
+        "paragraphs": [
+          "WA battery support has its own eligibility, product and installer rules, and it can be combined with the federal discount. Our WA incentives page explains the scheme, and every quote names the rule it used."
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "perth",
+    "stateSlug": "wa",
+    "stateCode": "WA",
+    "stateName": "Western Australia",
+    "city": "Perth",
+    "path": "/locations/wa/perth/",
+    "title": "Solar and batteries in Perth | Complete Energy Group",
+    "description": "Perth solar and battery design under Western Power, for high yield, hot roofs and suburbs where export capacity is already close to full.",
+    "h1": "Perth",
+    "lead": "Perth has excellent sun and a grid that notices when a suburb is already full of inverters. Our Perth office is at {address:perth}. Connection is through Western Power on the South West Interconnected System.",
+    "lastReviewed": "2026-12-16",
+    "staffed": false,
+    "distributor": "Western Power",
+    "irradiance": "About 4.4 kWh/kW/day as an annual average on a good north face.",
+    "climate": "Dry heat and strong summer sun. Shade from a single tree still matters more than the panel brand.",
+    "exportNote": "Western Power hosting limits can restrict export in some suburbs. We check your address before sizing the inverter.",
+    "sections": [
+      {
+        "heading": "Export capacity in busy suburbs",
+        "paragraphs": [
+          "A great roof in a suburb with lots of solar can still be offered a small export limit. The design then focuses on using more of your own power, adding a battery, or choosing a smaller inverter. We tell you this at the start."
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "state",
+    "slug": "sa",
+    "stateSlug": "sa",
+    "stateCode": "SA",
+    "stateName": "South Australia",
+    "city": "South Australia",
+    "path": "/locations/sa/",
+    "title": "Solar design in South Australia | Complete Energy Group",
+    "description": "South Australian solar on SA Power Networks, where rooftop solar is already a large share of the grid. Export control is part of the design.",
+    "h1": "South Australia",
+    "lead": "South Australia has one of the highest rates of rooftop solar in the world, so export limits, voltage and flexible connection offers are a normal part of design. SA Power Networks is the distributor, and your retailer is a separate choice.",
+    "lastReviewed": "2026-12-16",
+    "staffed": false,
+    "distributor": "SA Power Networks",
+    "irradiance": "About 4.2 kWh/kW/day for Adelaide as an annual average on a good north face.",
+    "climate": "Hot, dry summers and mild winters. High existing solar penetration is the grid fact that changes designs.",
+    "exportNote": "Flexible exports and low fixed limits both exist. The offer for the National Metering Identifier is the one we design to.",
+    "sections": [
+      {
+        "heading": "Solar-heavy streets",
+        "paragraphs": [
+          "Voltage rise in a street with lots of solar is a real limit. The answer may be a smaller export setting, a battery, or in some cases no extra panels. We model it before recommending a system."
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "adelaide",
+    "stateSlug": "sa",
+    "stateCode": "SA",
+    "stateName": "South Australia",
+    "city": "Adelaide",
+    "path": "/locations/sa/adelaide/",
+    "title": "Solar and batteries in Adelaide | Complete Energy Group",
+    "description": "Adelaide solar and battery design with SA Power Networks export limits and flexible connection offers built into the system from day one.",
+    "h1": "Adelaide",
+    "lead": "Adelaide roofs produce well and the local grid already carries a lot of solar. Our Adelaide office is at {address:adelaide}. SA Power Networks sets the connection rules.",
+    "lastReviewed": "2026-12-16",
+    "staffed": false,
+    "distributor": "SA Power Networks",
+    "irradiance": "About 4.2 kWh/kW/day as an annual average on an unshaded north face.",
+    "climate": "Hot summers, cool clear winters. Both the yield and the export offer belong in the model.",
+    "exportNote": "Flexible or fixed export limits are increasingly common in Adelaide. We design to the offer for your meter.",
+    "sections": [
+      {
+        "heading": "Batteries in a solar-heavy city",
+        "paragraphs": [
+          "When export is worth little or is limited, a battery is for evening use and backup. We price that on its own merits, without promising you can go off-grid."
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "state",
+    "slug": "tas",
+    "stateSlug": "tas",
+    "stateCode": "TAS",
+    "stateName": "Tasmania",
+    "city": "Tasmania",
+    "path": "/locations/tas/",
+    "title": "Solar design in Tasmania | Complete Energy Group",
+    "description": "Tasmanian solar sized for lower yield and TasNetworks rules. Complete Energy Group will say when the roof does not justify the array.",
+    "h1": "Tasmania",
+    "lead": "Tasmania has lower sun and a hydro-heavy grid. Solar can still make sense, but the roof has to be right. TasNetworks is the distributor. We do not have a Tasmanian office, so work is arranged by postcode with a local licensed electrician.",
+    "lastReviewed": "2026-12-16",
+    "staffed": false,
+    "distributor": "TasNetworks",
+    "irradiance": "About 3.5 kWh/kW/day for Hobart as an annual average. Roof direction matters more than the panel brand.",
+    "climate": "Cool and cloudy, with a big drop in winter generation. Our models show the winter months clearly.",
+    "exportNote": "TasNetworks connection standards apply. Export value depends on the retailer offer at the time.",
+    "sections": [
+      {
+        "heading": "An honest roof assessment",
+        "paragraphs": [
+          "A shaded, south-facing roof in Hobart is sometimes not worth doing. We will tell you that rather than sell you a system that cannot pay its way."
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "state",
+    "slug": "act",
+    "stateSlug": "act",
+    "stateCode": "ACT",
+    "stateName": "Australian Capital Territory",
+    "city": "Australian Capital Territory",
+    "path": "/locations/act/",
+    "title": "Solar design in the ACT | Complete Energy Group",
+    "description": "ACT solar and battery design under Evoenergy, with territory programs checked at quote time. No published Canberra shopfront.",
+    "h1": "Australian Capital Territory",
+    "lead": "Canberra roofs face cold winters, hot summers and Evoenergy connection rules. The ACT Sustainable Household Scheme offers low-interest loans for batteries and other eligible upgrades. We do not have a Canberra office, so work is arranged by postcode.",
+    "lastReviewed": "2026-12-16",
+    "staffed": false,
+    "distributor": "Evoenergy",
+    "irradiance": "About 4.3 kWh/kW/day for Canberra as an annual average on a good north face.",
+    "climate": "Cold winters and strong summer sun. Frost and heat both belong in the equipment choice.",
+    "exportNote": "Evoenergy connection requirements are confirmed per site.",
+    "sections": [
+      {
+        "heading": "ACT programs",
+        "paragraphs": [
+          "Sustainable Household Scheme loans can be combined with the federal battery discount, but they are loans, not rebates. Our ACT incentives page explains the current rules."
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "state",
+    "slug": "nt",
+    "stateSlug": "nt",
+    "stateCode": "NT",
+    "stateName": "Northern Territory",
+    "city": "Northern Territory",
+    "path": "/locations/nt/",
+    "title": "Solar design in the Northern Territory | Complete Energy Group",
+    "description": "Northern Territory solar under high irradiance and Power and Water connection rules. Remote sites are scoped as their own design, not a Darwin copy.",
+    "h1": "Northern Territory",
+    "lead": "The Territory has strong sun, serious heat and long distances between sites. Power and Water Corporation sets connection rules for the main towns. A remote stand-alone site needs an off-grid design. We do not have a Territory office, so work is arranged by postcode.",
+    "lastReviewed": "2026-12-16",
+    "staffed": false,
+    "distributor": "Power and Water Corporation for connected towns",
+    "irradiance": "About 4.4 kWh/kW/day for Darwin and 5.0 for Alice Springs as annual averages. Heat reduces output on hot days.",
+    "climate": "Extreme heat and a humid build-up season. Equipment ratings and service access matter more than brand.",
+    "exportNote": "Connection rules for Darwin, Katherine and Alice Springs are not identical. We ask which grid you are on.",
+    "sections": [
+      {
+        "heading": "Distance is a cost",
+        "paragraphs": [
+          "Return visits are expensive. We prefer equipment with local support and monitoring that alerts you to a fault quickly, rather than at the next bill."
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,204 @@
+[
+  {
+    "slug": "federal",
+    "path": "/rebates-and-savings/federal/",
+    "title": "Federal solar and battery incentives | Complete Energy Group",
+    "description": "How federal STCs discount rooftop solar and home batteries under the Cheaper Home Batteries Program, and the changes due from March and April 2027.",
+    "h1": "Federal incentives for solar and batteries",
+    "lead": "The national incentive for rooftop solar and home batteries is the Small-scale Renewable Energy Scheme, run by the Clean Energy Regulator. It applies in every state and territory, and it usually shows up as a discount on your installer's invoice.",
+    "lastReviewed": "2026-12-16",
+    "regulator": "Clean Energy Regulator and DCCEEW",
+    "sourceUrl": "https://www.dcceew.gov.au/energy/programs/cheaper-home-batteries",
+    "sections": [
+      {
+        "heading": "Solar panels",
+        "paragraphs": [
+          "Solar systems earn small-scale technology certificates based on size, postcode zone and a deeming period that falls by one year each January until the scheme ends with 2030. A system installed in 2026 is deemed for five years, and one installed in 2027 for four. Since 1 October 2026, systems above 100 kW and up to 1 MW receive a fixed five-year deeming period."
+        ]
+      },
+      {
+        "heading": "The Cheaper Home Batteries Program",
+        "paragraphs": [
+          "Since 1 July 2025, eligible home and small business batteries also earn certificates. The discount depends on usable capacity and on the STC factor on the day the battery is installed. The battery must be 5 to 100 kWh nominal capacity, on the Clean Energy Council approved list, able to join a virtual power plant if it is grid-connected, and installed by an accredited installer."
+        ],
+        "bullets": [
+          "From 1 March 2027: capacity above 14 kWh earns a reduced share of certificates",
+          "From 1 April 2027: only the first 25 kWh of usable capacity earns certificates, and the factor steps down every quarter",
+          "The program is scheduled to end on 31 December 2029",
+          "These changes were announced on 11 December 2026 and depend on regulations being made"
+        ]
+      },
+      {
+        "heading": "Combining federal and state support",
+        "paragraphs": [
+          "Federal certificates can be combined with some state programs, such as the NSW virtual power plant incentive and the WA Residential Battery Scheme. Your state page explains what is open where you live."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "nsw",
+    "path": "/rebates-and-savings/nsw/",
+    "title": "NSW solar rebates and certificates | Complete Energy Group",
+    "description": "NSW solar and battery incentives: federal STCs, the NSW virtual power plant incentive for batteries up to 50 kWh, and where to check current rules.",
+    "h1": "New South Wales incentives",
+    "lead": "NSW households use the federal certificate scheme for solar panels and batteries. The NSW Government no longer offers an upfront household battery discount. Instead, it pays an incentive for connecting a battery to a virtual power plant.",
+    "lastReviewed": "2026-12-16",
+    "regulator": "Energy NSW and IPART",
+    "sourceUrl": "https://www.energy.nsw.gov.au/households/grants-rebates/household-energy-saving-upgrades/virtual-power-plant-vpp-incentive",
+    "sections": [
+      {
+        "heading": "The virtual power plant incentive",
+        "paragraphs": [
+          "From 1 July 2026, batteries from 2 kWh up to 50 kWh can qualify, with the payment calculated on up to 28 kWh made available to the grid. The amount depends on the virtual power plant provider and contract you choose, and it can be claimed once per meter. It can be combined with the federal battery discount.",
+          "Feed-in rates are set by your retailer, not by the state. A Complete Energy Group design names any incentive it assumes and the date it was checked."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "vic",
+    "path": "/rebates-and-savings/vic/",
+    "title": "Victorian solar rebates and loans | Complete Energy Group",
+    "description": "Victoria's Solar Homes panel rebate and interest-free loan run until 30 June 2027, then move to Victorian Energy Upgrades. Battery loans have closed.",
+    "h1": "Victoria incentives",
+    "lead": "Solar Victoria still offers a solar panel rebate with an optional interest-free loan for eligible owner-occupiers. Battery loans under the program have closed, so batteries rely on the federal discount.",
+    "lastReviewed": "2026-12-16",
+    "regulator": "Solar Victoria",
+    "sourceUrl": "https://www.solar.vic.gov.au/solar-panel-rebate",
+    "sections": [
+      {
+        "heading": "Who can get the solar panel rebate",
+        "paragraphs": [
+          "Eligibility includes a combined household taxable income under $150,000, a property valued under $3 million, no solar installed at the address in the last 10 years, and use of an authorised retailer and approved products. Rebates are released monthly, and you must have approval before installation."
+        ]
+      },
+      {
+        "heading": "Changes from 1 July 2027",
+        "paragraphs": [
+          "The current rebate and loan stay open until 30 June 2027. From 1 July 2027, household solar support moves into the Victorian Energy Upgrades program. The new discount and its rules have not been published yet, so a quote for installation after that date should not assume the current rebate."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "qld",
+    "path": "/rebates-and-savings/qld/",
+    "title": "Queensland solar incentives | Complete Energy Group",
+    "description": "Queensland has no open state battery rebate since the Battery Booster closed. Federal STCs apply to solar and batteries, plus a landlord program.",
+    "h1": "Queensland incentives",
+    "lead": "Queensland's Battery Booster closed in 2024 and has not been replaced. Households rely on federal certificates for solar panels and batteries. Feed-in rates in south-east Queensland are a retailer offer.",
+    "lastReviewed": "2026-12-16",
+    "regulator": "Queensland energy policy",
+    "sourceUrl": "https://www.epw.qld.gov.au/",
+    "sections": [
+      {
+        "heading": "What is open",
+        "paragraphs": [
+          "The federal certificate scheme applies to solar panels and to eligible batteries under the Cheaper Home Batteries Program. Landlords may be eligible for the state's Supercharged Solar for Renters program for solar on a rented home. High sun is an advantage in the yield model, but it is not a subsidy, and we keep the two separate in a quote."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "wa",
+    "path": "/rebates-and-savings/wa/",
+    "title": "Western Australian solar incentives | Complete Energy Group",
+    "description": "The WA Residential Battery Scheme gives Synergy and Horizon Power customers a battery rebate when they join a virtual power plant, on top of federal STCs.",
+    "h1": "Western Australia incentives",
+    "lead": "Western Australia runs its own battery scheme on a grid separate from the eastern states. The WA Residential Battery Scheme can be combined with the federal Cheaper Home Batteries Program.",
+    "lastReviewed": "2026-12-16",
+    "regulator": "Energy Policy WA",
+    "sourceUrl": "https://www.wa.gov.au/organisation/energy-policy-wa/wa-residential-battery-scheme-questions-answers",
+    "sections": [
+      {
+        "heading": "WA Residential Battery Scheme",
+        "paragraphs": [
+          "Synergy and Horizon Power customers can receive a rebate, with a higher amount in Horizon Power areas, and may be offered a no-interest loan. The battery must be new, able to join a virtual power plant, and on the retailer's supported list, and you must join that retailer's virtual power plant. The rebate is applied by an approved vendor. It remains available until the planned 100,000 rebates have been allocated."
+        ]
+      },
+      {
+        "heading": "A different market",
+        "paragraphs": [
+          "Buyback rates in WA are set under state arrangements that do not match the National Electricity Market. Our designs use the offer you can actually sign."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "sa",
+    "path": "/rebates-and-savings/sa/",
+    "title": "South Australian solar incentives | Complete Energy Group",
+    "description": "South Australian solar incentives: federal STCs, retailer-funded virtual power plant incentives under REPS, and SA Power Networks export rules.",
+    "h1": "South Australia incentives",
+    "lead": "South Australia's standalone Home Battery Scheme has closed. Households use federal certificates for solar and batteries, and some retailers pay a virtual power plant incentive under the Retailer Energy Productivity Scheme.",
+    "lastReviewed": "2026-12-16",
+    "regulator": "Department for Energy and Mining",
+    "sourceUrl": "https://www.energymining.sa.gov.au/",
+    "sections": [
+      {
+        "heading": "Three separate mechanisms",
+        "paragraphs": [
+          "Federal certificates, retailer-funded virtual power plant incentives, and retailer feed-in rates are three different things. Virtual power plant incentive funding depends on the retailer and has been limited to priority households at times. We list each one separately in a quote so you can see where the savings come from."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "tas",
+    "path": "/rebates-and-savings/tas/",
+    "title": "Tasmanian solar incentives | Complete Energy Group",
+    "description": "Tasmania's Energy Saver Loan Scheme closed in 2025, leaving federal STCs for solar and batteries. Lower yield makes a careful roof assessment essential.",
+    "h1": "Tasmania incentives",
+    "lead": "Tasmania's Energy Saver Loan Scheme closed in September 2025. Federal certificates still apply to solar panels and eligible batteries. With lower sun hours, yield matters more here than anywhere else in the country.",
+    "lastReviewed": "2026-12-16",
+    "regulator": "Renewables, Climate and Future Industries Tasmania",
+    "sourceUrl": "https://www.recfit.tas.gov.au/",
+    "sections": [
+      {
+        "heading": "Yield first, incentive second",
+        "paragraphs": [
+          "A generous feed-in rate on a shaded roof is still a shaded roof. We assess the roof and the winter generation before any incentive goes into the numbers."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "act",
+    "path": "/rebates-and-savings/act/",
+    "title": "ACT solar incentives | Complete Energy Group",
+    "description": "ACT incentives for Canberra homes: federal STCs plus low-interest Sustainable Household Scheme loans for batteries and other eligible upgrades.",
+    "h1": "Australian Capital Territory incentives",
+    "lead": "Canberra households can combine federal certificates with low-interest loans from the ACT Sustainable Household Scheme for batteries and other eligible products. Evoenergy handles the connection, not the incentive.",
+    "lastReviewed": "2026-12-16",
+    "regulator": "ACT Climate Choices",
+    "sourceUrl": "https://www.climatechoices.act.gov.au/",
+    "sections": [
+      {
+        "heading": "A loan is not a discount",
+        "paragraphs": [
+          "Scheme loans still have to be repaid. Solar panels are no longer covered by Scheme loans for most households, though concession card holders may get support through other ACT programs. We show the loan separately from the equipment price so you can see what is a discount and what is debt."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "nt",
+    "path": "/rebates-and-savings/nt/",
+    "title": "Northern Territory solar incentives | Complete Energy Group",
+    "description": "The NT Home and Business Battery Scheme is fully allocated, so federal STCs are the main support. Remote sites are scoped as their own off-grid design.",
+    "h1": "Northern Territory incentives",
+    "lead": "The NT Home and Business Battery Scheme reached its funding limit and is closed to new grants. The federal certificate scheme still applies to solar panels and eligible batteries, and the NT's high-sun zone earns more solar certificates per kilowatt.",
+    "lastReviewed": "2026-12-16",
+    "regulator": "Northern Territory Government",
+    "sourceUrl": "https://nt.gov.au/",
+    "sections": [
+      {
+        "heading": "Town grid or stand-alone",
+        "paragraphs": [
+          "Darwin, Katherine and Alice Springs are grid-connected towns. A station far from the nearest power line needs an off-grid design. We confirm which one the site is before looking at incentives."
+        ]
+      }
+    ]
+  }
+]

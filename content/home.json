@@ -1,0 +1,29 @@
+{
+  "title": "Solar and battery design for Australia | Complete Energy Group",
+  "description": "Complete Energy Group designs home and business solar, batteries and EV charging around Australian bills, roofs and network rules. Request a design, not a package.",
+  "h1": "Solar and storage, specified around the bill you pay.",
+  "lead": "Complete Energy Group designs residential and commercial energy systems for Australian roofs, distributors and rebate rules. We publish the equipment, the method and the limits of a calculator. A price comes after a design.",
+  "lastReviewed": "2026-12-16",
+  "faqs": [
+    {
+      "q": "Do you sell a fixed solar package?",
+      "a": "No. Two roofs with the same kilowatt rating can need different switchboards, export limits and mounting. We specify a system after looking at usage, the roof and the local network, then we quote that design."
+    },
+    {
+      "q": "Can you tell me the payback from the calculator?",
+      "a": "The calculators on this site use published planning assumptions, which are dated on the tools page. They are a way to see which inputs move the result. They are not a forecast of your bill and not a quote."
+    },
+    {
+      "q": "Which brands do you install?",
+      "a": "We specify modules, inverters and batteries that are approved for installation in Australia at the time of order, and that have local warranty support. Brand pages explain how we choose. We do not lock you to a single manufacturer."
+    },
+    {
+      "q": "Do you work outside the cities listed on the site?",
+      "a": "Yes, in many areas. Our offices are listed on the locations page, and we cover other Australian postcodes where we can arrange a local licensed electrician. Tell us your postcode and we will confirm."
+    },
+    {
+      "q": "How do you handle an enquiry?",
+      "a": "The form asks for your Australian phone number, suburb and postcode, and your consent to contact you. We confirm your mobile by SMS, then a designer calls you to talk through your usage, your roof and what you want the system to do."
+    }
+  ]
+}

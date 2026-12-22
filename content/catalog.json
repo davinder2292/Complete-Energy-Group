@@ -1,0 +1,673 @@
+[
+  {
+    "kind": "battery",
+    "slug": "tesla-powerwall-3",
+    "brand": "Tesla",
+    "name": "Powerwall 3",
+    "path": "/batteries/tesla-powerwall-3/",
+    "title": "Tesla Powerwall 3 in Australia | Complete Energy Group",
+    "description": "How Complete Energy Group specifies a Tesla Powerwall 3: usable energy, integrated inverter, backup circuits and the Australian datasheet for your distributor.",
+    "h1": "Tesla Powerwall 3",
+    "lead": "Powerwall 3 is Tesla's integrated battery and solar inverter. We specify it when a single enclosure, a high output and Tesla's monitoring are the brief, and when the Australian datasheet matches the distributor's connection rules.",
+    "lastReviewed": "2026-12-06",
+    "specs": [
+      { "label": "Usable energy", "value": "13.5 kWh on Tesla's published residential specification" },
+      { "label": "Topology", "value": "Integrated solar inverter, so it is not a drop-in for every existing string inverter" },
+      { "label": "Backup", "value": "Whole-home or essential-circuit backup depends on the switchboard and the gateway specified" }
+    ],
+    "sections": [
+      {
+        "heading": "When it is the right drawing",
+        "paragraphs": [
+          "Choose it for a new system or a replacement where you want the battery and the solar inverter in one product family. It is a poor fit when you have a healthy string inverter you intend to keep. We say that before we order one."
+        ]
+      },
+      {
+        "heading": "What we confirm on the Australian sheet",
+        "paragraphs": [
+          "Output, backup arrangement and stacking differ by market. We specify from the current Australian datasheet and the distributor's connection agreement, not from a US brochure. Price is a quote, because the gateway, the board and the backup scope move it."
+        ]
+      }
+    ],
+    "faqs": [
+      { "q": "Can Powerwall 3 run my whole house in a blackout?", "a": "Only if the switchboard and the gateway are designed for that load. Large loads such as ducted air-conditioning may need to be shed. We list the circuits in the design rather than promising the whole house." },
+      { "q": "Does it work with panels I already own?", "a": "Often, because the solar inverter is inside the Powerwall 3. The existing inverter is then retired or reworked. We check the array voltage against Tesla's window before anyone is on the roof." }
+    ],
+    "sources": [{ "label": "Tesla Powerwall", "url": "https://www.tesla.com/powerwall" }]
+  },
+  {
+    "kind": "battery",
+    "slug": "tesla-powerwall-2",
+    "brand": "Tesla",
+    "name": "Powerwall 2",
+    "path": "/batteries/tesla-powerwall-2/",
+    "title": "Tesla Powerwall 2 in Australia | Complete Energy Group",
+    "description": "Powerwall 2 is an AC-coupled battery we still specify for existing solar. Complete Energy Group checks parts support and pairs it with a compatible inverter.",
+    "h1": "Tesla Powerwall 2",
+    "lead": "Powerwall 2 is the earlier AC-coupled Tesla battery, with 13.5 kWh of usable energy on Tesla's published sheet. It still comes up when a household wants Tesla monitoring beside an existing solar inverter, or when a second unit is being added to a Powerwall 2 they already run.",
+    "lastReviewed": "2026-12-06",
+    "specs": [
+      { "label": "Usable energy", "value": "13.5 kWh" },
+      { "label": "Coupling", "value": "AC-coupled, so the solar inverter stays in the design" },
+      { "label": "Continuous output", "value": "5 kW on the widely published specification. We confirm the unit in front of us" }
+    ],
+    "sections": [
+      {
+        "heading": "New install or a sibling for one you own",
+        "paragraphs": [
+          "For a brand-new system we will usually compare it with Powerwall 3 rather than assume the older architecture. For a home that already has a compatible inverter and wants Tesla's app, Powerwall 2 can still be the cleaner addition. Availability and firmware support are checked at order time, not assumed from this page."
+        ]
+      }
+    ],
+    "faqs": [
+      { "q": "Should I wait and buy Powerwall 3 instead?", "a": "If you are replacing the solar inverter anyway, Powerwall 3 is usually the cleaner design. If your inverter is new and healthy, adding a Powerwall 2 can avoid throwing that inverter away. We price both when both are available." }
+    ],
+    "sources": [{ "label": "Tesla Powerwall", "url": "https://www.tesla.com/powerwall" }]
+  },
+  {
+    "kind": "battery",
+    "slug": "byd-battery-box",
+    "brand": "BYD",
+    "name": "Battery-Box",
+    "path": "/batteries/byd-battery-box/",
+    "title": "BYD Battery-Box in Australia | Complete Energy Group",
+    "description": "BYD Battery-Box is a modular lithium battery we stack to the usable energy you need. Complete Energy Group matches it to a compatible hybrid inverter.",
+    "h1": "BYD Battery-Box",
+    "lead": "Battery-Box is a modular lithium iron phosphate platform. The useful question is not the brand slogan. It is how many modules you need, which inverter speaks to that stack, and whether the switchboard can take the backup arrangement.",
+    "lastReviewed": "2026-12-06",
+    "specs": [
+      { "label": "Chemistry", "value": "Lithium iron phosphate" },
+      { "label": "Form", "value": "Modular stack. Capacity is the module count, not a single SKU" },
+      { "label": "Inverter", "value": "Specified as a pair. We do not sell the battery into an unsupported inverter" }
+    ],
+    "sections": [
+      {
+        "heading": "Why modular helps, and where it doesn't",
+        "paragraphs": [
+          "You can add modules later if the inverter and the space were planned for it. You cannot treat that as a promise if the first design filled the inverter's battery port. We write the expansion headroom into the quote or we say there is none."
+        ]
+      }
+    ],
+    "faqs": [
+      { "q": "Is BYD a fit for a single-phase home?", "a": "Yes, with a single-phase hybrid inverter on the compatible list. Three-phase homes use a different inverter pairing. The module count follows the evening load, not a default stack." }
+    ],
+    "sources": [{ "label": "BYD Battery-Box", "url": "https://www.bydbatterybox.com/" }]
+  },
+  {
+    "kind": "battery",
+    "slug": "sungrow",
+    "brand": "Sungrow",
+    "name": "Sungrow batteries",
+    "path": "/batteries/sungrow/",
+    "title": "Sungrow solar batteries in Australia | Complete Energy Group",
+    "description": "Sungrow battery modules specified with Sungrow hybrid inverters for Australian homes and small business. One monitoring platform, checked against the CEC list.",
+    "h1": "Sungrow battery storage",
+    "lead": "Sungrow's battery modules make the most sense beside a Sungrow hybrid inverter. You get one monitoring login and a stack you can size. We still check the approved combination rather than mixing a Sungrow battery with a random hybrid.",
+    "lastReviewed": "2026-12-06",
+    "specs": [
+      { "label": "Best pairing", "value": "Sungrow hybrid inverter from the compatible list" },
+      { "label": "Form", "value": "Modular. Usable energy depends on the module count" },
+      { "label": "Where it suits", "value": "Homes and small commercial sites that want one vendor for inverter and storage" }
+    ],
+    "sections": [
+      {
+        "heading": "Matched inverter and battery",
+        "paragraphs": [
+          "We will not put a Sungrow battery on an inverter Sungrow does not support and call it a system. Warranty arguments start exactly there. The design names the inverter model and the battery model together."
+        ]
+      }
+    ],
+    "faqs": [],
+    "sources": [{ "label": "Sungrow", "url": "https://www.sungrowpower.com/" }]
+  },
+  {
+    "kind": "battery",
+    "slug": "growatt",
+    "brand": "Growatt",
+    "name": "Growatt batteries",
+    "path": "/batteries/growatt/",
+    "title": "Growatt solar batteries in Australia | Complete Energy Group",
+    "description": "Growatt battery options for Australian solar, specified only with a supported Growatt inverter and a current Clean Energy Council listing.",
+    "h1": "Growatt battery storage",
+    "lead": "Growatt is often shortlisted where the budget is tighter and the inverter and battery can stay in one family. We treat it with the same datasheet discipline as a premium brand: approved listing, local support, and a backup design the board can actually do.",
+    "lastReviewed": "2026-12-06",
+    "specs": [
+      { "label": "Pairing", "value": "Growatt hybrid inverter on the supported list" },
+      { "label": "Check at order", "value": "CEC listing and the Australian warranty path" },
+      { "label": "Fit", "value": "Homes that want storage without a premium enclosure" }
+    ],
+    "sections": [
+      {
+        "heading": "Where we slow down",
+        "paragraphs": [
+          "Service network and parts matter more on a value brand, not less. If we cannot see a local warranty path for the model on the day, we do not specify it just because the brochure price is lower."
+        ]
+      }
+    ],
+    "faqs": [],
+    "sources": [{ "label": "Growatt", "url": "https://www.growatt.com/" }]
+  },
+  {
+    "kind": "battery",
+    "slug": "lg-chem-resu",
+    "brand": "LG Energy Solution",
+    "name": "RESU",
+    "path": "/batteries/lg-chem-resu/",
+    "title": "LG RESU battery in Australia | Complete Energy Group",
+    "description": "LG Energy Solution RESU batteries, and whether that model is still supplied here. Complete Energy Group confirms stock and warranty before specifying one.",
+    "h1": "LG Energy Solution RESU",
+    "lead": "RESU is the LG Energy Solution home battery line many Australian houses already have. New specification depends on whether that model is still sold and supported here. We check both before it appears on a quote. A page on our site is not a stock promise.",
+    "lastReviewed": "2026-12-06",
+    "specs": [
+      { "label": "Brand", "value": "LG Energy Solution (the RESU line was widely sold as LG Chem)" },
+      { "label": "Status", "value": "Confirm current supply. Some capacities have been retired" },
+      { "label": "Existing fleets", "value": "We can often still service or expand around a RESU that is already installed" }
+    ],
+    "sections": [
+      {
+        "heading": "Already on the wall",
+        "paragraphs": [
+          "If you have a RESU, the useful work is often the inverter compatibility and the remaining warranty, not a speech about a new chemistry. Bring the model number. We will tell you if expansion is real or if replacement is the honest path."
+        ]
+      }
+    ],
+    "faqs": [],
+    "sources": [{ "label": "LG Energy Solution", "url": "https://www.lgessbattery.com/" }]
+  },
+  {
+    "kind": "battery",
+    "slug": "alpha-ess",
+    "brand": "Alpha ESS",
+    "name": "Alpha ESS",
+    "path": "/batteries/alpha-ess/",
+    "title": "Alpha ESS batteries in Australia | Complete Energy Group",
+    "description": "Alpha ESS all-in-one batteries for Australian homes. Complete Energy Group specifies the model only when the CEC listing and local support are current.",
+    "h1": "Alpha ESS storage",
+    "lead": "Alpha ESS sells all-in-one battery systems that appeal when you want the inverter and the cells specified together. We use the same gate as every other brand on this site: current Australian approval, a warranty path, and a backup design that fits the board.",
+    "lastReviewed": "2026-12-06",
+    "specs": [
+      { "label": "Form", "value": "All-in-one systems. Model capacity is confirmed from the current sheet" },
+      { "label": "Fit", "value": "Homes that want a single supplier for inverter and battery" },
+      { "label": "Gate", "value": "CEC listing and Australian support at the date of order" }
+    ],
+    "sections": [
+      {
+        "heading": "All-in-one means all-in-one",
+        "paragraphs": [
+          "You are buying the vendor's inverter as well as the cells. That is a feature if you like their monitoring, and a constraint if you already own a different hybrid."
+        ]
+      }
+    ],
+    "faqs": [],
+    "sources": [{ "label": "Alpha ESS", "url": "https://www.alphaess.com/" }]
+  },
+  {
+    "kind": "inverter",
+    "slug": "sungrow",
+    "brand": "Sungrow",
+    "name": "Sungrow inverters",
+    "path": "/inverters/sungrow/",
+    "title": "Sungrow solar inverters in Australia | Complete Energy Group",
+    "description": "Sungrow string and hybrid inverters for Australian homes and small business, specified against the export limit and any battery in the design.",
+    "h1": "Sungrow inverters",
+    "lead": "Sungrow is a common Australian specification because the residential and small-commercial range covers string and hybrid, and the monitoring is one login. We still pick the model from the phase, the array and the export cap.",
+    "lastReviewed": "2026-12-06",
+    "specs": [
+      { "label": "Topologies", "value": "String and hybrid" },
+      { "label": "Battery", "value": "Hybrid models pair with supported Sungrow batteries" },
+      { "label": "Network", "value": "Export limit and AS/NZS 4777 settings are part of commissioning" }
+    ],
+    "sections": [
+      {
+        "heading": "String or hybrid",
+        "paragraphs": [
+          "If storage is out of scope and the roof is simple, a string inverter is the smaller, calmer machine. If a battery is in the design, we specify the hybrid that speaks to the stack we named. We do not fit a string inverter and promise an easy battery later unless the later path is real."
+        ]
+      }
+    ],
+    "faqs": [],
+    "sources": [{ "label": "Sungrow", "url": "https://www.sungrowpower.com/" }]
+  },
+  {
+    "kind": "inverter",
+    "slug": "goodwe",
+    "brand": "GoodWe",
+    "name": "GoodWe inverters",
+    "path": "/inverters/goodwe/",
+    "title": "GoodWe solar inverters in Australia | Complete Energy Group",
+    "description": "GoodWe string and hybrid inverters specified for Australian grid codes. Complete Energy Group matches the model to phase, array size and battery plans.",
+    "h1": "GoodWe inverters",
+    "lead": "GoodWe has a wide hybrid range that shows up when a household wants battery-ready hardware without jumping to a premium European badge. The model still has to match the array voltage, the phase and the distributor's settings.",
+    "lastReviewed": "2026-12-06",
+    "specs": [
+      { "label": "Topologies", "value": "String and hybrid" },
+      { "label": "Strength", "value": "Broad residential hybrid range" },
+      { "label": "Our check", "value": "Australian grid-code firmware and the battery pairing list" }
+    ],
+    "sections": [
+      {
+        "heading": "Firmware is part of the product",
+        "paragraphs": [
+          "An inverter that cannot take the current Australian grid profile is not a bargain. Commissioning includes the right profile for the distributor. We record the firmware version in the handover."
+        ]
+      }
+    ],
+    "faqs": [],
+    "sources": [{ "label": "GoodWe", "url": "https://www.goodwe.com/" }]
+  },
+  {
+    "kind": "inverter",
+    "slug": "fronius",
+    "brand": "Fronius",
+    "name": "Fronius inverters",
+    "path": "/inverters/fronius/",
+    "title": "Fronius solar inverters in Australia | Complete Energy Group",
+    "description": "Fronius GEN24 and related inverters for Australian roofs, chosen when service life, local support and a clear backup path matter more than the lowest sticker.",
+    "h1": "Fronius inverters",
+    "lead": "Fronius is the specification we reach for when serviceability and a long local parts story matter. GEN24 hybrids cover solar now and a battery path that is documented, not implied. You pay for that clarity. We will say so.",
+    "lastReviewed": "2026-12-06",
+    "specs": [
+      { "label": "Range we specify", "value": "Current GEN24 hybrid family, confirmed available in Australia" },
+      { "label": "Backup", "value": "Depends on the variant. Full backup is a board design, not a logo" },
+      { "label": "Service", "value": "Australian support channel checked at order" }
+    ],
+    "sections": [
+      {
+        "heading": "Compared with a value hybrid",
+        "paragraphs": [
+          "The sungrow-versus-fronius note on this site is about service and topology, not a winner. If the budget is the constraint and the roof is simple, a value hybrid can be the right call. If you want the service network, Fronius earns the conversation."
+        ]
+      }
+    ],
+    "faqs": [],
+    "sources": [{ "label": "Fronius", "url": "https://www.fronius.com/en/solar-energy" }]
+  },
+  {
+    "kind": "inverter",
+    "slug": "enphase",
+    "brand": "Enphase",
+    "name": "Enphase microinverters",
+    "path": "/inverters/enphase/",
+    "title": "Enphase microinverters in Australia | Complete Energy Group",
+    "description": "Enphase microinverters for shaded or complex Australian roofs, with module-level monitoring. Complete Energy Group sizes the array around the microinverter current.",
+    "h1": "Enphase microinverters",
+    "lead": "Microinverters live under each module. That suits roofs broken into small faces, shade from a neighbour's tree, and owners who want to see each panel. It is a worse fit when you want the cheapest watt on a single north-facing rectangle.",
+    "lastReviewed": "2026-12-06",
+    "specs": [
+      { "label": "Topology", "value": "Module-level microinverters" },
+      { "label": "Monitoring", "value": "Per module" },
+      { "label": "Battery", "value": "An AC-coupled battery is a separate design decision" }
+    ],
+    "sections": [
+      {
+        "heading": "Shade is the honest reason",
+        "paragraphs": [
+          "On a clean roof, a string inverter is usually simpler. On a roof with three orientations or a chimney shadow, module-level conversion stops one shaded panel from dragging the string. We recommend Enphase for that problem, not as a default badge."
+        ]
+      }
+    ],
+    "faqs": [],
+    "sources": [{ "label": "Enphase", "url": "https://enphase.com/en-au" }]
+  },
+  {
+    "kind": "inverter",
+    "slug": "saj",
+    "brand": "SAJ",
+    "name": "SAJ inverters",
+    "path": "/inverters/saj/",
+    "title": "SAJ solar inverters in Australia | Complete Energy Group",
+    "description": "SAJ hybrid and string inverters for budget-sensitive Australian solar. Specified only with a current approval listing and a local warranty path.",
+    "h1": "SAJ inverters",
+    "lead": "SAJ is on the list because households ask for a lower-cost hybrid. We will specify it when the model is approved for Australia and we can see who honours the warranty. We will not specify it to hit a price if that path is fuzzy.",
+    "lastReviewed": "2026-12-06",
+    "specs": [
+      { "label": "Role", "value": "Value string and hybrid" },
+      { "label": "Gate", "value": "CEC listing and Australian warranty support" },
+      { "label": "Commissioning", "value": "Grid profile recorded in the handover, same as any other brand" }
+    ],
+    "sections": [
+      {
+        "heading": "Price is not the specification",
+        "paragraphs": [
+          "A cheaper inverter that strands you during a fault is not cheap. The quote names the warranty term and the support channel. If we cannot name them, the model is not on the quote."
+        ]
+      }
+    ],
+    "faqs": [],
+    "sources": [{ "label": "SAJ", "url": "https://www.saj-electric.com/" }]
+  },
+  {
+    "kind": "panel",
+    "slug": "jinko",
+    "brand": "Jinko Solar",
+    "name": "Jinko modules",
+    "path": "/solar-panels/jinko/",
+    "title": "Jinko solar panels in Australia | Complete Energy Group",
+    "description": "Jinko modules specified for Australian roofs when the wattage, temperature coefficient and warranty path suit the site. Approval is checked at order.",
+    "h1": "Jinko solar modules",
+    "lead": "Jinko is a high-volume manufacturer. That is useful when you want a current wattage class and a datasheet that is easy to match to a rail system. It is not, by itself, a reason to ignore LONGi or Trina on the same roof.",
+    "lastReviewed": "2026-12-06",
+    "specs": [
+      { "label": "What we match", "value": "Wattage, dimensions, temperature coefficient, wind rating" },
+      { "label": "Warranty", "value": "Product and performance terms from the current Australian sheet" },
+      { "label": "Gate", "value": "Clean Energy Council approved module list at order" }
+    ],
+    "sections": [
+      {
+        "heading": "Wattage is a roof decision",
+        "paragraphs": [
+          "A higher wattage module means fewer modules for the same array, which matters on a small roof and matters less on a big one. We pick the format that tiles the roof without wasting a row, then check the inverter's voltage window."
+        ]
+      }
+    ],
+    "faqs": [],
+    "sources": [{ "label": "Jinko Solar", "url": "https://www.jinkosolar.com/" }]
+  },
+  {
+    "kind": "panel",
+    "slug": "longi",
+    "brand": "LONGi",
+    "name": "LONGi modules",
+    "path": "/solar-panels/longi/",
+    "title": "LONGi solar panels in Australia | Complete Energy Group",
+    "description": "LONGi modules for Australian homes and businesses. Complete Energy Group compares format and temperature performance with the other volume brands, not a logo.",
+    "h1": "LONGi solar modules",
+    "lead": "LONGi is specified when the module format tiles the roof and the temperature coefficient suits a hot site. We compare it with Jinko and Trina on those numbers. Brand preference is not a design input.",
+    "lastReviewed": "2026-12-06",
+    "specs": [
+      { "label": "Decision", "value": "Format, efficiency, temperature coefficient" },
+      { "label": "Climate", "value": "Hot roofs punish a poor temperature coefficient more than a mild coastal roof does" },
+      { "label": "Gate", "value": "CEC approved list at the date of order" }
+    ],
+    "sections": [
+      {
+        "heading": "Side by side with Jinko",
+        "paragraphs": [
+          "The comparison page on this site is there because people search for a winner. There isn't a permanent one. The datasheets move every season. We attach the sheets used for your job to the proposal."
+        ]
+      }
+    ],
+    "faqs": [],
+    "sources": [{ "label": "LONGi", "url": "https://www.longi.com/" }]
+  },
+  {
+    "kind": "panel",
+    "slug": "trina",
+    "brand": "Trina Solar",
+    "name": "Trina modules",
+    "path": "/solar-panels/trina/",
+    "title": "Trina solar panels in Australia | Complete Energy Group",
+    "description": "Trina Solar modules specified for Australian conditions. Complete Energy Group checks dimensions, warranty and the approved product list before ordering.",
+    "h1": "Trina solar modules",
+    "lead": "Trina is another volume manufacturer with formats that suit both residential rails and larger commercial arrays. We use it when the mechanical rating and the electrical window fit the site, and when the warranty document is the Australian one.",
+    "lastReviewed": "2026-12-06",
+    "specs": [
+      { "label": "Use", "value": "Residential and commercial arrays" },
+      { "label": "Check", "value": "Mechanical load, dimensions, temperature coefficient" },
+      { "label": "Gate", "value": "CEC listing and the warranty territory" }
+    ],
+    "sections": [
+      {
+        "heading": "Commercial roofs",
+        "paragraphs": [
+          "On a big roof the module is also a labour decision. A format that is awkward to handle costs more to install than a slightly lower nameplate wattage. We include that in the specification instead of chasing the highest watt on the slide."
+        ]
+      }
+    ],
+    "faqs": [],
+    "sources": [{ "label": "Trina Solar", "url": "https://www.trinasolar.com/" }]
+  },
+  {
+    "kind": "panel",
+    "slug": "ja",
+    "brand": "JA Solar",
+    "name": "JA Solar modules",
+    "path": "/solar-panels/ja/",
+    "title": "JA Solar panels in Australia | Complete Energy Group",
+    "description": "JA Solar modules for Australian rooftops and commercial arrays. Specified from the datasheet and the approved list, alongside the other volume manufacturers.",
+    "h1": "JA Solar modules",
+    "lead": "JA Solar sits in the same volume tier as Jinko, LONGi and Trina. We specify it when the format, the temperature behaviour and the price on the day beat the alternatives for that roof. There is no house brand.",
+    "lastReviewed": "2026-12-06",
+    "specs": [
+      { "label": "Tier of decision", "value": "Datasheet and warranty, not a ranking article" },
+      { "label": "Roof", "value": "Format has to tile without a stranded row" },
+      { "label": "Gate", "value": "CEC approved module at order" }
+    ],
+    "sections": [
+      {
+        "heading": "Same rules as the other volume brands",
+        "paragraphs": [
+          "If a salesperson tells you JA, Jinko or LONGi is universally best, they are reading a script. The roof, the climate and this quarter's sheet decide. We attach the sheet."
+        ]
+      }
+    ],
+    "faqs": [],
+    "sources": [{ "label": "JA Solar", "url": "https://www.jasolar.com/" }]
+  },
+  {
+    "kind": "panel",
+    "slug": "sharp",
+    "brand": "Sharp",
+    "name": "Sharp modules",
+    "path": "/solar-panels/sharp/",
+    "title": "Sharp solar panels in Australia | Complete Energy Group",
+    "description": "Sharp modules for owners who want that brand and a current Australian approval. Complete Energy Group checks supply and warranty before it is written into a design.",
+    "h1": "Sharp solar modules",
+    "lead": "Sharp is a name households ask for because they have seen it on electronics for decades. The solar module still has to pass the same gate as a volume brand: current approval, a warranty you can claim in Australia, and a format that fits the roof.",
+    "lastReviewed": "2026-12-06",
+    "specs": [
+      { "label": "Why it's here", "value": "Owners request the brand" },
+      { "label": "Gate", "value": "CEC listing, Australian warranty, live supply" },
+      { "label": "If supply is thin", "value": "We say so and specify an alternative rather than waiting in silence" }
+    ],
+    "sections": [
+      {
+        "heading": "Brand familiarity is not a datasheet",
+        "paragraphs": [
+          "We will specify Sharp when the current module is genuinely available and approved. We will not specify a household name that we cannot get, and then substitute on the day without telling you."
+        ]
+      }
+    ],
+    "faqs": [],
+    "sources": [{ "label": "Sharp", "url": "https://www.sharp.com.au/" }]
+  },
+  {
+    "kind": "panel",
+    "slug": "suntech",
+    "brand": "Suntech",
+    "name": "Suntech modules",
+    "path": "/solar-panels/suntech/",
+    "title": "Suntech solar panels in Australia | Complete Energy Group",
+    "description": "Suntech modules specified only when the current model is approved and supported in Australia. Complete Energy Group does not rely on the brand's history.",
+    "h1": "Suntech solar modules",
+    "lead": "Suntech is a long-standing solar name with a corporate history that is not a design input. What matters is the module we can buy this month, its approval, and who stands behind the warranty in Australia. If those three are solid, it can be specified. If they are not, it cannot.",
+    "lastReviewed": "2026-12-06",
+    "specs": [
+      { "label": "Decision", "value": "Current model, not the brand's past" },
+      { "label": "Gate", "value": "CEC listing and a named Australian warranty path" },
+      { "label": "Substitution", "value": "Never silent. A change of module is a new specification" }
+    ],
+    "sections": [
+      {
+        "heading": "History is not a performance rating",
+        "paragraphs": [
+          "We do not write a romance about early solar manufacturers, and we do not punish a current datasheet for an old corporate story. The sheet, the listing and the warranty are the whole test."
+        ]
+      }
+    ],
+    "faqs": [],
+    "sources": [{ "label": "Suntech", "url": "https://www.suntech-power.com/" }]
+  },
+  {
+    "kind": "system",
+    "slug": "6-6kw",
+    "brand": "Complete Energy Group",
+    "name": "6.6 kW solar system",
+    "path": "/solar/systems/6-6kw/",
+    "title": "6.6 kW solar system in Australia | Complete Energy Group",
+    "description": "What a 6.6 kW array usually means on an Australian house: module count, single-phase export limits, and when it is the wrong size. Not a package price.",
+    "h1": "The 6.6 kW array, without the package myth.",
+    "lead": "6.6 kW became a familiar Australian house size because of export limits around 5 kW on many single-phase networks and because of the way certificates were deemed. Familiar is not the same as correct for your bill.",
+    "lastReviewed": "2026-12-06",
+    "specs": [
+      { "label": "Array", "value": "About 6.6 kW of modules. At 440 W, that is 15 modules, if that format tiles the roof" },
+      { "label": "Inverter", "value": "Often a 5 kW single-phase inverter where the distributor caps export near 5 kW" },
+      { "label": "Who it suits", "value": "A modest house with a clear roof and daytime use, or a household that wants a conservative first array" }
+    ],
+    "sections": [
+      {
+        "heading": "When 6.6 kW is too small",
+        "paragraphs": [
+          "A ducted house, a pool and an EV that is home in the day will outgrow 6.6 kW quickly. Adding later is possible only if the inverter and the roof were planned for it. If the bill is already high, we start the design larger instead of selling the familiar number."
+        ]
+      },
+      {
+        "heading": "Export is not the same as array size",
+        "paragraphs": [
+          "The array can be 6.6 kW while the inverter exports 5 kW. The difference is used in the house or clipped. A battery changes that picture. The distributor's cap is local. Ausgrid is not Western Power."
+        ]
+      }
+    ],
+    "faqs": [
+      { "q": "How much roof does 6.6 kW need?", "a": "Fifteen modern modules need a clear rectangle, often under 35 square metres including gaps, depending on format. Hips, whirs and shade eat that. We measure the roof rather than assume a catalogue layout." }
+    ],
+    "sources": [{ "label": "Clean Energy Council system guidance", "url": "https://www.cleanenergycouncil.org.au/" }]
+  },
+  {
+    "kind": "system",
+    "slug": "10kw",
+    "brand": "Complete Energy Group",
+    "name": "10 kW solar system",
+    "path": "/solar/systems/10kw/",
+    "title": "10 kW solar system in Australia | Complete Energy Group",
+    "description": "A 10 kW array for larger homes or three-phase supply. Complete Energy Group designs it around export limits and daytime load, not a package.",
+    "h1": "10 kW, for the house that has outgrown 6.6.",
+    "lead": "A 10 kW array suits a larger all-electric home, a three-phase supply, or a small workshop with daytime load. On single phase it collides with export limits sooner, so the design has to say where the extra energy goes.",
+    "lastReviewed": "2026-12-06",
+    "specs": [
+      { "label": "Modules", "value": "About 23 modules at 440 W, subject to the format that tiles" },
+      { "label": "Supply", "value": "Comfortable on three-phase. On single phase, export limiting or a battery is part of the design" },
+      { "label": "Use", "value": "Larger homes, work-from-home load, small commercial" }
+    ],
+    "sections": [
+      {
+        "heading": "Don't buy 10 kW to impress the meter",
+        "paragraphs": [
+          "If you are out all day and the feed-in rate is poor, a bigger array mostly becomes a cheap export. That can still be rational, but it should be a choice you see in the model, not a surprise in winter when the bill barely moves."
+        ]
+      }
+    ],
+    "faqs": [],
+    "sources": [{ "label": "Energy.gov.au solar guidance", "url": "https://www.energy.gov.au/" }]
+  },
+  {
+    "kind": "system",
+    "slug": "13-3kw",
+    "brand": "Complete Energy Group",
+    "name": "13.3 kW solar system",
+    "path": "/solar/systems/13-3kw/",
+    "title": "13.3 kW solar system in Australia | Complete Energy Group",
+    "description": "A 13.3 kW array is a three-phase home or small business size. Complete Energy Group checks roof structure, export and inverter current before specifying it.",
+    "h1": "13.3 kW is a three-phase conversation.",
+    "lead": "This size shows up on large family homes and small commercial roofs. It is rarely a single-phase story. The roof structure, the inverter current and the export agreement do more work than the round number.",
+    "lastReviewed": "2026-12-06",
+    "specs": [
+      { "label": "Modules", "value": "About 30 modules at 440 W" },
+      { "label": "Supply", "value": "Typically three-phase" },
+      { "label": "Watch", "value": "Roof structure, voltage rise, export cap" }
+    ],
+    "sections": [
+      {
+        "heading": "Why this number exists",
+        "paragraphs": [
+          "13.3 kW is a common step above 10 kW when the roof allows a clean extra row and the daytime load can absorb it. It is not a magic certificate band. If your roof only fits 11 kW cleanly, 11 kW is the better design."
+        ]
+      }
+    ],
+    "faqs": [],
+    "sources": [{ "label": "Clean Energy Regulator", "url": "https://cer.gov.au/" }]
+  },
+  {
+    "kind": "system",
+    "slug": "25kw",
+    "brand": "Complete Energy Group",
+    "name": "25 kW solar system",
+    "path": "/solar/systems/25kw/",
+    "title": "25 kW commercial solar in Australia | Complete Energy Group",
+    "description": "A 25 kW commercial array specified from interval data and the site export limit. Complete Energy Group treats it as a business design, not a scaled-up house.",
+    "h1": "25 kW belongs to a business load.",
+    "lead": "Twenty-five kilowatts is a small commercial array: a warehouse office, a workshop, a childcare centre, a strata plant room. The drawing follows the interval data and the roof structure. House rules of thumb stop being useful here.",
+    "lastReviewed": "2026-12-06",
+    "specs": [
+      { "label": "Typical site", "value": "Small business or a very large three-phase home" },
+      { "label": "Design inputs", "value": "Interval data, demand charges, roof structure, shutdown window" },
+      { "label": "Scheme", "value": "Still generally inside the small-scale threshold. We confirm with the regulator" }
+    ],
+    "sections": [
+      {
+        "heading": "Export limits bite harder",
+        "paragraphs": [
+          "Networks often cap export well below 25 kW. A system that cannot export the surplus needs daytime load or controlled export. We model that before we order panels. A full roof of modules that clip all afternoon is not a clever design."
+        ]
+      }
+    ],
+    "faqs": [],
+    "sources": [{ "label": "Clean Energy Regulator", "url": "https://cer.gov.au/" }]
+  },
+  {
+    "kind": "system",
+    "slug": "30kw",
+    "brand": "Complete Energy Group",
+    "name": "30 kW solar system",
+    "path": "/solar/systems/30kw/",
+    "title": "30 kW solar system for business | Complete Energy Group",
+    "description": "30 kW solar for Australian businesses with daytime load. Complete Energy Group sizes inverters, export and roof access as a project, not a catalogue kit.",
+    "h1": "30 kW, where access and export dominate.",
+    "lead": "At 30 kW the interesting problems are the roof structure, how the electricians get up there, and how much the distributor will accept. The module brand is a later line on the drawing.",
+    "lastReviewed": "2026-12-06",
+    "specs": [
+      { "label": "Scale", "value": "Small to mid commercial" },
+      { "label": "Programme", "value": "Network application, access, shutdown, commissioning record" },
+      { "label": "Data", "value": "Interval metering if the retailer can provide it" }
+    ],
+    "sections": [
+      {
+        "heading": "Kits are the wrong mental model",
+        "paragraphs": [
+          "A 30 kW 'kit' ignores purlins, asbestos, switchboard faults and a landlord's roof warranty. We scope those in the proposal. If the roof cannot take the array, the honest outcome is a smaller system or a ground mount, not a discount."
+        ]
+      }
+    ],
+    "faqs": [],
+    "sources": [{ "label": "Energy.gov.au", "url": "https://www.energy.gov.au/" }]
+  },
+  {
+    "kind": "system",
+    "slug": "50kw",
+    "brand": "Complete Energy Group",
+    "name": "50 kW solar system",
+    "path": "/solar/systems/50kw/",
+    "title": "50 kW commercial solar in Australia | Complete Energy Group",
+    "description": "A 50 kW commercial solar design for Australian sites, earning small-scale certificates. Interval data, export limits and roof structure decide the array.",
+    "h1": "50 kW is a small-scale system. It is not a small job.",
+    "lead": "Fifty kilowatts sits under the 100 kW line for standard small-scale certificates, which is why the size is popular. The engineering is still commercial: three-phase supply, a real export agreement, and a roof or ground frame that has been checked.",
+    "lastReviewed": "2026-12-16",
+    "specs": [
+      { "label": "Scheme", "value": "Small-scale technology certificates, with the deeming period for the installation year" },
+      { "label": "Site", "value": "Workshops, small warehouses, schools, refrigeration with a daytime component" },
+      { "label": "Risk", "value": "Export caps, voltage rise, roof structure, programme" }
+    ],
+    "sections": [
+      {
+        "heading": "Consumption data earns its keep",
+        "paragraphs": [
+          "At this size a year of interval data changes the inverter count. A site with a morning peak and an empty afternoon should not get the same drawing as a cold store. We will pause the design until we have the file, or we will label the model as coarse."
+        ]
+      }
+    ],
+    "faqs": [
+      { "q": "Is 50 kW the largest system you design?", "a": "No. Systems above 100 kW and up to 1 MW can now earn STCs with a fixed five-year deeming period, or choose Guarantee of Origin certificates instead. The engineering review is heavier, and we scope those projects on their own terms rather than as a bigger 50 kW." }
+    ],
+    "sources": [{ "label": "Clean Energy Regulator", "url": "https://cer.gov.au/" }]
+  }
+]

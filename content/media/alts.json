@@ -1,0 +1,19 @@
+{
+  "home-hero.jpg": { "alt": "Brick home at dusk with black solar panels on a tiled roof and warm light in the windows", "illustrative": true, "width": 1280, "height": 720 },
+  "residential.jpg": { "alt": "Weatherboard home with solar panels on a corrugated metal roof under a clear sky", "illustrative": true, "width": 1280, "height": 720 },
+  "commercial.jpg": { "alt": "Aerial view of a warehouse roof covered in long rows of solar panels", "illustrative": true, "width": 1280, "height": 720 },
+  "off-grid.jpg": { "alt": "Ground-mounted solar array beside an iron shed on a remote property at sunrise", "illustrative": true, "width": 1280, "height": 720 },
+  "batteries.jpg": { "alt": "Wall-mounted home battery and conduit in a clean garage", "illustrative": true, "width": 1280, "height": 720 },
+  "inverters.jpg": { "alt": "Inverter and isolator mounted on a rendered exterior wall in dappled light", "illustrative": true, "width": 1280, "height": 720 },
+  "panels.jpg": { "alt": "Rows of black monocrystalline solar panels under strong sun", "illustrative": true, "width": 1280, "height": 720 },
+  "ev-charging.jpg": { "alt": "Electric car charging from a wall charger in a home carport at dusk", "illustrative": true, "width": 1280, "height": 720 },
+  "business-energy.jpg": { "alt": "Engineer holding a tablet with a load profile in front of commercial switchgear", "illustrative": true, "width": 1280, "height": 720 },
+  "rebates.jpg": { "alt": "Aerial view of a leafy suburb where many roofs carry solar panels", "illustrative": true, "width": 1280, "height": 720 },
+  "guides.jpg": { "alt": "Roof plan drawing with a panel layout, a ruler, a pencil and a calculator", "illustrative": true, "width": 1280, "height": 720 },
+  "tools.jpg": { "alt": "Smart meter and circuit breakers inside a household meter box", "illustrative": true, "width": 1280, "height": 720 },
+  "locations.jpg": { "alt": "City skyline at golden hour behind flat roofs fitted with solar panels", "illustrative": true, "width": 1280, "height": 720 },
+  "about.jpg": { "alt": "Design desk with a 3D roof model on screen and printed electrical drawings", "illustrative": true, "width": 1280, "height": 720 },
+  "contact.jpg": { "alt": "Hand holding a phone with an energy dashboard in front of a home with rooftop solar", "illustrative": true, "width": 1280, "height": 720 },
+  "detail-install.jpg": { "alt": "Two installers in harnesses fixing a solar panel to rails on a tiled roof", "illustrative": true, "width": 1152, "height": 864 },
+  "detail-cells.jpg": { "alt": "Macro view of solar cell texture and silver busbars catching warm light", "illustrative": true, "width": 1152, "height": 864 }
+}
